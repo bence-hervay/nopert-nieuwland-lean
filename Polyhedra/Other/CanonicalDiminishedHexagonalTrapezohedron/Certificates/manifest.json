@@ -1,0 +1,2443 @@
+{
+ "solid": "other/canonical-diminished-hexagonal-trapezohedron",
+ "pieces": [
+  {
+   "file": "Chunk0.lean",
+   "bytes": 8076192,
+   "sha256": "f06468f6bedf53bd6b60e60ad31907ed50a51c2d3f6a7d6155d14051b6151f59",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims0",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims1",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims2",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims3",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims4",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims5",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims6",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims7",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims8",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims9",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims10",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims11",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims12",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims13",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims14",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims15",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims16",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims17",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims18",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims19",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims20",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims21",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims22",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims23",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims24",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims25",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims26",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims27",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims28",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims29",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims30",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims31",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims32",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims33",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims34",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims35",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims36",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims37",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims38",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims39",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims40",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims41",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims42",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims43",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims44",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims45",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims46",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims47",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims48",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims49",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims50",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims51",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims52",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims53",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims54",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims55",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims56",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims57",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims58",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims59",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims60",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims61",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims62",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims63",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims64",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims65",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims66",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims67",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims68",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims69",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims70",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims71",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims72",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims73",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims74",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims75",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims76",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims77",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims78",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims79",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims80",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims81",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims82",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims83",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims84",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims85",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims86",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims87",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims88",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims89",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims90",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims91",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims92",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims93",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims94",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims95",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims96",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims97",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims98",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims99",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims100",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims101",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims102",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims103",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims104",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims105",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims106",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims107",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims108",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims109",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims110",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims111",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims112",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims113",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims114",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims115",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims116",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims117",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims118",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Chunk1.lean",
+   "bytes": 332856,
+   "sha256": "08945f0c671241117eab95eda7f773ff9f09bad6fe615ba8eb4d46b50b20feff",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Chunk10.lean",
+   "bytes": 154229,
+   "sha256": "a74695512bb936530a3dfe03e86738376ff13659ba70d415238da2c494e78107",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Chunk11.lean",
+   "bytes": 2502,
+   "sha256": "ebcd311add791d2063a5aeaed8fb5f54d77eeb0efd495eee19e0271d40b6198c",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Chunk2.lean",
+   "bytes": 371337,
+   "sha256": "37d106c9a0a82dd308c6e5ea57e558e9e7f3329f828812b2752e95362df04fbe",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Chunk3.lean",
+   "bytes": 2612,
+   "sha256": "3cce814c0f81e2456232fe0e8e76e16e6855a6fe786b8f8855a0b456b592de5d",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Chunk4.lean",
+   "bytes": 3505051,
+   "sha256": "3a907e1762292e611785c1aab7fb270c81410c76880c6ed5dc8461103af23c96",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims119",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims120",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims121",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims122",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims123",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims124",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims125",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims126",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims127",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims128",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims129",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims130",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims131",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims132",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims133",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims134",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims135",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims136",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims137",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims138",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims139",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims140",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims141",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims142",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims143",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims144",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims145",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims146",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims147",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims148",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims149",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims150",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims151",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims152",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims153",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims154",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims155",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims156",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims157",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims158",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims159",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims160",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims161",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims162",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims163",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims164",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims165",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims166",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims167",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims168",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims169",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims170",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims171",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims172",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims173",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims174",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims175",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims176",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims177",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims178",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims179",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims180",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims181",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims182",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims183",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims184",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Chunk5.lean",
+   "bytes": 305133,
+   "sha256": "9b16383ce7fad7ddb78a9d4768b1e88efcd800666742b5af7827df931bd28661",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Chunk6.lean",
+   "bytes": 265971,
+   "sha256": "a9997e24750558dacdc41b66d201fac3168763f75a20d6e2d64b6caa3a4903f1",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Chunk7.lean",
+   "bytes": 2610,
+   "sha256": "a82976ed95f0d548233813cc1e7339cd414d17897dcdff2c6bf5bf16e85de2e8",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Chunk8.lean",
+   "bytes": 6175115,
+   "sha256": "d486166f48fa557ca6609050afeec1181667d43f4386cbbb49e65d9428c55e98",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims185",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims186",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims187",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims188",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims189",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims190",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims191",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims192",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims193",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims194",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims195",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims196",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims197",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims198",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims199",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims200",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims201",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims202",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims203",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims204",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims205",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims206",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims207",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims208",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims209",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims210",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims211",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims212",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims213",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims214",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims215",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims216",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims217",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims218",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims219",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims220",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims221",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims222",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims223",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims224",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims225",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims226",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims227",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims228",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims229",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims230",
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Claims231",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Chunk9.lean",
+   "bytes": 166901,
+   "sha256": "bf22cc6732a34bac34d86dcb7f1c2f87674b9fab9dafff9b0f34f279da6142fe",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims0.lean",
+   "bytes": 258466,
+   "sha256": "2f0591862a0941a9fe7d3e5b8719d11781986709b2d65432970a48ae725f5779",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims1.lean",
+   "bytes": 242046,
+   "sha256": "4aac69ff0f737a8ff3ab0b1795fcb2d317a9eb7cff2db9e595c7ed6b28f40d4a",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims10.lean",
+   "bytes": 223883,
+   "sha256": "0e6baa8e26026a5d59bc7376fc355a5b163ec787651b15c0bc2084a93ad9ed15",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims100.lean",
+   "bytes": 96156,
+   "sha256": "cb78faf9ad3ba6bcf8094f0e2e8e050efa5964bcfd82bacef554f589c04f418b",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims101.lean",
+   "bytes": 73377,
+   "sha256": "49251bf1b9b2097c8aafdd033caee305b7b2926adb9148cfbe1986111427c9e0",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims102.lean",
+   "bytes": 18275,
+   "sha256": "ed46c2e88f332eedd63847d18cdf1e0d77e75b187c33415b115d8435f93dfd02",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims103.lean",
+   "bytes": 73905,
+   "sha256": "944eba2633a87895bf7de40428296a34a5316a3d536fcfac2ab50a6c07594faa",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims104.lean",
+   "bytes": 40475,
+   "sha256": "4428b4a52941b6f921420ff7e767077b6aa66ac9fa83db03c208364a2779d895",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims105.lean",
+   "bytes": 465604,
+   "sha256": "a3e51d2d2ee8b1f2e3a28b5cc35bc74e6d18800b13e0120c0ffc2957dee83e03",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims106.lean",
+   "bytes": 6912,
+   "sha256": "eb8211aafb3d7889f0f2a97dc18ea61e9f80e481110fb7b29c2181d958406cf5",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims107.lean",
+   "bytes": 43768,
+   "sha256": "e04c4cccd98c8f5f9dc3ba90142cc43cfbfec112c75b63b871484be455df74e1",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims108.lean",
+   "bytes": 46564,
+   "sha256": "313c8df94df640927c575aae0cce33d08a2d92731b199303eca2f69831ed9ea5",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims109.lean",
+   "bytes": 75992,
+   "sha256": "717928d5be188f2da73cfd6159c890270c6cd547fa03e5d7d045abcd7fb25551",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims11.lean",
+   "bytes": 114975,
+   "sha256": "6758ece72ac03abd96d93bcf3f217030fa1f1a23e9118e11612d31fcb60f78d0",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims110.lean",
+   "bytes": 25124,
+   "sha256": "786590b7ecf4beb5b7cbce23404e1550b6c4b580e14bd72989f7fe08ae24a790",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims111.lean",
+   "bytes": 97182,
+   "sha256": "9ab86e089da0ed33294bfeb401de09f142ae20f1567abf6bd26a4451e84eff51",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims112.lean",
+   "bytes": 275410,
+   "sha256": "e5c3be1fd75698511b5f09e99a3d36052943d0db36a09815cda19a3e19bf8232",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims113.lean",
+   "bytes": 173161,
+   "sha256": "355eeaae1b02efb23011bea51af926432f955c98c81f873adb52992a48181d0f",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims114.lean",
+   "bytes": 44736,
+   "sha256": "f208d26bb65b3d55e7a2418ab5879b6a9cd18100742daa8f41e706d55eaf8d42",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims115.lean",
+   "bytes": 83506,
+   "sha256": "07bc4116cb7dabc39c6f5b9e8e0357b7d5f10156cf8390bcd94ec34ab34645d4",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims116.lean",
+   "bytes": 249041,
+   "sha256": "53f7a1bee8e5c14d7c8c004c7b265c68b8ab941c704b67887df39604dda60a0e",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims117.lean",
+   "bytes": 160308,
+   "sha256": "33c4219701e4bb2c7f53c94009cf037e68f0101827cfa46be6c2723654ed512a",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims118.lean",
+   "bytes": 41366,
+   "sha256": "46a0a4c23aa6665bbdd535b6cfa9cba77054897e930ede29fad94ce4e264ba96",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims119.lean",
+   "bytes": 115410,
+   "sha256": "02420b1651e0f456a8cbac0f5882c04691a26817fde09139fff65a36bb226e70",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims12.lean",
+   "bytes": 906098,
+   "sha256": "395f4d6242875f817ca13f53bb33fec1c3970c36a614a9b786b1e0cdf6d0fd18",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims120.lean",
+   "bytes": 81720,
+   "sha256": "ca322457af91230ff6d66313ae0c261bbbb838625ccbd63e10ffb912a9cb65ab",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims121.lean",
+   "bytes": 53183,
+   "sha256": "e7eba0c5f5f2ea48d78f3189668b579d262b0850a03c5f52513ee6881ff0d6b9",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims122.lean",
+   "bytes": 237540,
+   "sha256": "402aa862d7db73c24a0eb3a0291f840eeb87796c986aaae05a4c3304aff2b5f8",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims123.lean",
+   "bytes": 36076,
+   "sha256": "f13f61b756629726160f475821719616b41664eed603ba4fc8260eddf460cb18",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims124.lean",
+   "bytes": 13387,
+   "sha256": "22667be39e1ecf6fe14d10cf4d72dbf035ecf4f09d0c712ca2972a15d4b80b77",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims125.lean",
+   "bytes": 57305,
+   "sha256": "82579334560d822414ba72ec16b3857556d0ba1cfb53d565a48a77dd78c0526c",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims126.lean",
+   "bytes": 38739,
+   "sha256": "58cdd270d051a5c1809618f873ab2683c4cab4f2099da293d2c7fda3ff575b33",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims127.lean",
+   "bytes": 90957,
+   "sha256": "2b41a8207c9edc0a7164d354f5f2e84e591b6ad66147789774a413cdbed00d5f",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims128.lean",
+   "bytes": 34624,
+   "sha256": "3bd98fba9a3efcb4933c498e9d362fb417464f9b1acd2c4228fd67f1ce45ef54",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims129.lean",
+   "bytes": 14982,
+   "sha256": "361734612f6fd4cd65789f34c5ca28f3ccd0bcf7a7e4c20bc10111d2d76023f9",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims13.lean",
+   "bytes": 67336,
+   "sha256": "9903ee700ba29b7a8f3526f73df94c3b87bf2d8c45bee93cc9ba95b3e70a877f",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims130.lean",
+   "bytes": 33911,
+   "sha256": "04283b0e98b27a9de678e7f883f61d7c89ab6e5182a6bb93208c8caab01d5bef",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims131.lean",
+   "bytes": 30182,
+   "sha256": "8967439c45b5c55939085a9e8c63c6996059fcb406045660e8ba06a9d2371c39",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims132.lean",
+   "bytes": 18132,
+   "sha256": "7277f3238e6aeb68d632dcbd5edd7df6543ee833e8699905a8d41df1cdfac96a",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims133.lean",
+   "bytes": 49249,
+   "sha256": "b5809c240e9b32d40b464a91ff91d4ac142dd904c369749af157d8c59452a2b5",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims134.lean",
+   "bytes": 35532,
+   "sha256": "8333bf624ce2d26ab6c2c16e3f8148d8efd7e879abefe067ed7546be681df6ae",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims135.lean",
+   "bytes": 380355,
+   "sha256": "efe7d79650661e1bcc571e0314db3df5fe32ef0c2134cd994e57af6c07baeae1",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims136.lean",
+   "bytes": 186261,
+   "sha256": "7b51dac914dfbe6c10c8a0a85ec95a6e8f8400ce2a4452c352e7e616ba9b04fa",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims137.lean",
+   "bytes": 21232,
+   "sha256": "812878f3a8d3022c803e780bc30282901805ed0bc8614dd5d4c0d920b31b2d1d",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims138.lean",
+   "bytes": 119799,
+   "sha256": "073b1101a315a63295c521f36d15263a32f290bfda6d6146aba051bb5de7b0fb",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims139.lean",
+   "bytes": 30111,
+   "sha256": "c444ef6422e18346208de69558edff15a11aa916c443cda67b4a4ec9fac343e4",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims14.lean",
+   "bytes": 22976,
+   "sha256": "b44c2e2a0d84fb08990e1686ba85a1c11d360186a890e0b44f4b06bd063ff121",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims140.lean",
+   "bytes": 30795,
+   "sha256": "42ab1b7cc53468e4b7e3fc5b453768d1a78063b8df5c5956afcd015528180487",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims141.lean",
+   "bytes": 25656,
+   "sha256": "524e0dd1593c989fcacf1dc7b4d7ccbb10cd2f1dc6bc479841012629b61afd26",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims142.lean",
+   "bytes": 27630,
+   "sha256": "65b74e61075d06974fbfaaf82f1babb49d664e1fef0f50dcbec52df946eda3e8",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims143.lean",
+   "bytes": 29160,
+   "sha256": "af27654efc1d334ebe1cdd9832f5046c06f92a0867ceceb748c62706c39e6252",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims144.lean",
+   "bytes": 101753,
+   "sha256": "3aef25f19c6c36f6dcc7dd0b07ffa401b820f698eeab88be2e9643d82a8d72e5",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims145.lean",
+   "bytes": 98093,
+   "sha256": "20f05a8c388693170c423d342b78e97aca4e2f1ce5126e9e31964311d94f8ac7",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims146.lean",
+   "bytes": 34844,
+   "sha256": "7eab47b63e69c3cb969c781322811184004363e95c6e9eb1c03d37631193b5b6",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims147.lean",
+   "bytes": 29448,
+   "sha256": "f8b5cb5422ea61e1a0d864449c7311242492ae29ea9cbf49e3d7727e7772f043",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims148.lean",
+   "bytes": 157297,
+   "sha256": "8dfc508c4dba12a6accaa7b33706c052fd0e00cb6fda6e2e1a86c811e82210a0",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims149.lean",
+   "bytes": 473580,
+   "sha256": "1478fc785872925722537c3efc0a284d775f31c1d2414ba06de09d30cce969f4",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims15.lean",
+   "bytes": 432687,
+   "sha256": "0d4edb16a7e165d2611030ad0664722fd1ca40ff633272510405367b2f3a2d77",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims150.lean",
+   "bytes": 30436,
+   "sha256": "ecb4d918f1117cca1c9689fb84a0e166bb1f85ecb75089c492da0fb4c023c569",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims151.lean",
+   "bytes": 15469,
+   "sha256": "eb26c22062566258e59d3a689c27a14ab093042d1ffd58cb5f0b010f64df14fb",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims152.lean",
+   "bytes": 190266,
+   "sha256": "5eb0a7c65c8107388a82a434ba51b8fd983a6f5fa453a8ec33fce5023b0ff9bf",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims153.lean",
+   "bytes": 34603,
+   "sha256": "7509a16570b4cfd28e79fba8b59114ce7ce4a807198f532195afceea506df537",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims154.lean",
+   "bytes": 88629,
+   "sha256": "f35b4d1d5f537c9ab319ec14a9fae55d283ee72480180e27dfa0be76037fc6cd",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims155.lean",
+   "bytes": 273915,
+   "sha256": "37b4d959b329b1cfd89aead3d62b2a265fe1ef6e46046c5e2c784ddb28b1794e",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims156.lean",
+   "bytes": 80265,
+   "sha256": "da4ec1ff09e122b87cb84a3f00815a1ec1aed74f68e4000d12365050ffefc8dc",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims157.lean",
+   "bytes": 72661,
+   "sha256": "8dea154d42f443df332c6c49fcae6c74b3667018485a9efe3e67304215720250",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims158.lean",
+   "bytes": 24197,
+   "sha256": "abc73cab96c213449163c48f8bd8d58212ece23e8e41bfd3a10306c579f1d049",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims159.lean",
+   "bytes": 36350,
+   "sha256": "7a2232e774a4de0c412a040787ca951c743272bfebcf72073f93a5a5152bc672",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims16.lean",
+   "bytes": 81892,
+   "sha256": "131055ab3721903901ce76266c60dc08137245061e08f8180c64ddc05be2925e",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims160.lean",
+   "bytes": 88780,
+   "sha256": "c9e53ab59bdce1e79f61ce88547b3a9f5dda21c7f1ebf6522f283d013adc10e1",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims161.lean",
+   "bytes": 134505,
+   "sha256": "af04011e7c92f4f74bfb76d2482a25ee0390632c9d3454bd5fadd62c63c24fc1",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims162.lean",
+   "bytes": 26817,
+   "sha256": "e47b6f2b975b123b6763ff1ff95aef5256c2f8c9564d196c32e668630170212a",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims163.lean",
+   "bytes": 26917,
+   "sha256": "8a2a8d2f410770b1c7fc6be4074326e37c3e57d617df07ed06ed1e9f56688f1c",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims164.lean",
+   "bytes": 140454,
+   "sha256": "7b5440383a5b3bac0517d911a4176631f7475eb290cfac8ae732c5cdb9847834",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims165.lean",
+   "bytes": 43110,
+   "sha256": "fe74cc224a9605f54663f905295b35325f0d167ab503cddd8d42cea7d48aaa76",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims166.lean",
+   "bytes": 44495,
+   "sha256": "9f9545307636a7c42f5cae843a540183554767ea5356657aaca3a908a9731d88",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims167.lean",
+   "bytes": 35756,
+   "sha256": "6dde626f9709e3834df5bbcd0ba2815caf3f535b310f31f49f152bcf645cec7d",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims168.lean",
+   "bytes": 25746,
+   "sha256": "05a3832ac9873dbef32b0a3273f00fa9e8b087a2707bd2392539a079ff0bad37",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims169.lean",
+   "bytes": 24757,
+   "sha256": "e52b0f5a03ab627438adaf1a5413fe070660b687722f583a501ec8de02e6798f",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims17.lean",
+   "bytes": 397210,
+   "sha256": "6a3a09cd5d833b3ef65b7be17431549961fb93f7a520153e1de9a830f9927c73",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims170.lean",
+   "bytes": 26932,
+   "sha256": "e6e627495b6d32e180caa708c0262c51b11f7ad9edb8f32f4f7d98470e27cc03",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims171.lean",
+   "bytes": 15932,
+   "sha256": "429c85d414e3c8e29fc2f570b4c2073f2fa8a2c130331ce4a425e3112591f65f",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims172.lean",
+   "bytes": 410592,
+   "sha256": "5ab386b1a859c97046bc53cbcde1a7516b51660fbb44460fd78154adf77e206f",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims173.lean",
+   "bytes": 37636,
+   "sha256": "a36581ceb137f3684e2d3fb3c9377cc50976c732ecced9fcb233efac9d1d7776",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims174.lean",
+   "bytes": 92807,
+   "sha256": "3f7dc08dd0c55438a90067ea856491010c80d81557866e649c500c586233fb97",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims175.lean",
+   "bytes": 33653,
+   "sha256": "19eac42ec726320b11bd7d14a1d7934bd6fe0378731a3a39c1bf64c3b9d6abfc",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims176.lean",
+   "bytes": 66189,
+   "sha256": "4f991b9819857f6ba5ef68d10dab2b0689cf46255d9877bcc491934d552db784",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims177.lean",
+   "bytes": 33111,
+   "sha256": "d1d535ec120db24d25b6373eb953a8498dfed6f70ea0cd6440a4b0c49be1b831",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims178.lean",
+   "bytes": 52407,
+   "sha256": "bad9e2d0e17b950349b6313029c43c298bec0168e636f25c14fee15ccd01f5af",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims179.lean",
+   "bytes": 33304,
+   "sha256": "21f0d954b2c688cbec1b5325cd6bedc4bc191ee036007298cb75b01d3c16f5b1",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims18.lean",
+   "bytes": 33889,
+   "sha256": "09ed20d01769197058d180c704f84763003d9ac2e6426cddf2b03631e5ac0f3f",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims180.lean",
+   "bytes": 66773,
+   "sha256": "6ce5829dc987fb218210dbce7b88ffe33930c34c6595fb55df35c6826c31f20d",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims181.lean",
+   "bytes": 15768,
+   "sha256": "965c64aa039de6cfdafcff8d3f7890f90c7cdd545c4a49e29505d2974d355a67",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims182.lean",
+   "bytes": 34930,
+   "sha256": "b93326736b606be7366363a6e8f3209cfb995826d9c3b20fe06b9a7a690121f7",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims183.lean",
+   "bytes": 31337,
+   "sha256": "07b2910f6b16c03a6d8d042c0c9012e483c8570714fa275023c920bbc604181f",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims184.lean",
+   "bytes": 21528,
+   "sha256": "04a72580fa8799e7fc258f654ee8f0dc5122bc79838189f358412bfc3025f2ab",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims185.lean",
+   "bytes": 17061,
+   "sha256": "8bdaababe030cc5b15b1c453ac28dd8b01f54b5f5d412271eccc0ffeaaaa2f0b",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims186.lean",
+   "bytes": 39212,
+   "sha256": "ea75f346a45cfdb3cd227e753e3945e543a8d9c680033ea8e832a652a4d6d8ad",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims187.lean",
+   "bytes": 18884,
+   "sha256": "616c4b681163dbba2c45e19416be190030d4e2f5ae5da50b81369afc7bb37952",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims188.lean",
+   "bytes": 56972,
+   "sha256": "22bac6d772f614bab7c6c7bd1ccb6ce4d59b6f4bab8e6429a1a90f9db851badb",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims189.lean",
+   "bytes": 36909,
+   "sha256": "14b4205b5524920dbf0945ab24d48e8ca07c1121307c2298ae2e6d201c8415c6",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims19.lean",
+   "bytes": 146720,
+   "sha256": "211ec38ef56d551b4f793adb279a181a49631fafc87b2666999640e3047db8fc",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims190.lean",
+   "bytes": 32663,
+   "sha256": "cfeae59246972a43423db42ba0990042c40ae49839d96863cdc732f25048b8c4",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims191.lean",
+   "bytes": 11410,
+   "sha256": "6fa01819122b4efd49ee093e2168202f65b2cadabca9dd1e6992ca3654fd7f99",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims192.lean",
+   "bytes": 31372,
+   "sha256": "0599b612435d71ca33794fd767fb309c4c4b112429566ed1527d43aa464c082c",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims193.lean",
+   "bytes": 20000,
+   "sha256": "320be625fb11a39932d4710bd17b19d3a529340774d5a70b7df8ff2b5eb4ce0b",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims194.lean",
+   "bytes": 41268,
+   "sha256": "65ef09086095da883db19f1cbb2618bcd438330d9962a8a60bac496fb9d76afe",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims195.lean",
+   "bytes": 22243,
+   "sha256": "bce1af432c3ba4fb7c2abb85f0aa94bba862b8e83cbbc7d0b2b90596d4da1731",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims196.lean",
+   "bytes": 36554,
+   "sha256": "d0f6f3f70cc766278bbde3bfcaa1d1a8fb0b4dbc28b9ba285c818da8baf3dc47",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims197.lean",
+   "bytes": 62906,
+   "sha256": "80305a291a04a859040f74b7b504bf735ca4853365cd2e54c9166555d3c1f1cf",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims198.lean",
+   "bytes": 29298,
+   "sha256": "a0dd0d12e9a8862e5a4e5585b53be0d65a418141041f1f04d38b584550abb833",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims199.lean",
+   "bytes": 36527,
+   "sha256": "7bd59dd0495007b7dab41e24cf9431b229cf76647579f88a84a0ec64dfc5a402",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims2.lean",
+   "bytes": 670307,
+   "sha256": "929b638e0908fdd32524d7e619d290e31bb020e6d05743a74ae9fbbfbe7d8143",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims20.lean",
+   "bytes": 156629,
+   "sha256": "4250eb3f868a5b886b5df1b610a2d55f894f965ff1b16fbdab8743a2b4ac4de8",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims200.lean",
+   "bytes": 32274,
+   "sha256": "fd374a38f75d5ea51512992c09bf6eeac71b81f2be796c8c8314ab5ae2db3b5c",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims201.lean",
+   "bytes": 34171,
+   "sha256": "cfefe09a3987d01fce88b6947b0c4f3798a76ff2f4f4494106dc8a1263dc0285",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims202.lean",
+   "bytes": 65458,
+   "sha256": "f009f6e30ea41a7dc5e19ca49e73b8b9ee158d5acb58216ef88574a27b7346ac",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims203.lean",
+   "bytes": 41443,
+   "sha256": "09676e4200f9bd659acd3f88a2f58d11f345bd122b2cdf87fc4ee909c0ccce30",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims204.lean",
+   "bytes": 14905,
+   "sha256": "d7457bbaa203d2593df4560e950ada0455e010696bb1ea52d676b574923153c5",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims205.lean",
+   "bytes": 41818,
+   "sha256": "14b9a9188237357bf7910ba7a2d037f4a67eacbff910bef648115042ea9f5e2c",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims206.lean",
+   "bytes": 29285,
+   "sha256": "c32661daa4322526a90feaaf05dd25e12fcd9e1b48a20e27475a3cc5d1602bf7",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims207.lean",
+   "bytes": 38239,
+   "sha256": "cedd5a5ba35fd210a9ffcdfccb799dc091e0d725b162123c7980c7815f80b827",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims208.lean",
+   "bytes": 60178,
+   "sha256": "dc7c5d7d7bdb6b69b240f79fbe2b2f041545ca06ad6c3d609a16f5c40c6fc961",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims209.lean",
+   "bytes": 42989,
+   "sha256": "797ff14180cc67886bf3aa25d675ece29c739397a627b034b3a41f7cb9b9027a",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims21.lean",
+   "bytes": 105013,
+   "sha256": "ad848a4fa453ad342e35875c5bd73a8e1bb17bb1afe3ad670e28a696feb924cd",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims210.lean",
+   "bytes": 35902,
+   "sha256": "46c57a538bdad9fd62384b70c174b63e020623e685551e405f7541a94116d67e",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims211.lean",
+   "bytes": 21621,
+   "sha256": "056fdf2666e939da9a745ecc61e8f451f587c3d87dbd69faba461d4e51cdff44",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims212.lean",
+   "bytes": 36758,
+   "sha256": "f21cd37c378721031eae68887dea0a134bb630868259110dfbaec7ef1a915444",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims213.lean",
+   "bytes": 6796,
+   "sha256": "e096d10544ec4ebb48ad7545230ed69258f8b5cc9c1f9aa314b46a1e11b27785",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims214.lean",
+   "bytes": 46863,
+   "sha256": "35efbab086493849bf5d0c6aedc8cb3eccb91f54ddb9d87d1a5b6c515b499626",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims215.lean",
+   "bytes": 27196,
+   "sha256": "f942997643eda580c3ba1466c3fd255c2dfccc4486892bd95d834796482065b2",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims216.lean",
+   "bytes": 67836,
+   "sha256": "919efd26f97468b00a0ed89ea36bc25b1ddf91cc945c8f8fb67155d87a8fbcab",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims217.lean",
+   "bytes": 45887,
+   "sha256": "f1bb0cac6f6f5be4364979fab1429d6c00a419f891fecbb17e8cc36c6838381f",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims218.lean",
+   "bytes": 38075,
+   "sha256": "7df55727c2027506732469465fa3fba8e3e4402b7432476a9d3aa5c5757bee39",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims219.lean",
+   "bytes": 35366,
+   "sha256": "9ec25ff1ce3436c00b373095a6935f6c7dc8ddf5594fa6256e4ba30426758407",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims22.lean",
+   "bytes": 311215,
+   "sha256": "df28cd65d3298da8cbdf50b5946a893342d7dac2675f6d4aba12e29768d1f3b3",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims220.lean",
+   "bytes": 29191,
+   "sha256": "c3f1a3d05d3034bfba0468c175ecfae1d6ce1f1c1ef7215779b0bdfea4da74ef",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims221.lean",
+   "bytes": 32360,
+   "sha256": "02c8a18d5037bc597f276fe2621a479c1e3155b7489195dfc0e25f863414c466",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims222.lean",
+   "bytes": 64103,
+   "sha256": "403c0823e6b705406e44e31e9391703c27e44dea658107cf2dfb7d5635c156a5",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims223.lean",
+   "bytes": 43384,
+   "sha256": "9b2cc240b79492e43deb6265076472af410c1f4d07f2f7f62a1936cc3612d149",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims224.lean",
+   "bytes": 39910,
+   "sha256": "c8637cc79df0e6c500ac63e0fff59acaafe3e8420b4206d15df873386a0af7f4",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims225.lean",
+   "bytes": 61908,
+   "sha256": "b5bb4897cf7bf73f0bcb74ffbd46fb76a1fa810a823341fab539dd41f199a97e",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims226.lean",
+   "bytes": 14012,
+   "sha256": "be5cd6321ff51d415c30f058d5446d80ca918c48bdf0dd0c80f5825d275ababf",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims227.lean",
+   "bytes": 59163,
+   "sha256": "de9c6954a37b96c6f7eb7b466cacb729a92152c7594f72c48d3b96ea52553bd2",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims228.lean",
+   "bytes": 27432,
+   "sha256": "d6074b42c1a8af62f21b7bbe4b9b382cb9691cb9b7b59dea0b710364e1d0b4d2",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims229.lean",
+   "bytes": 22654,
+   "sha256": "27c104379ae6b14a6a5c1fdc0c4d487761be286170443a0debfd19ba596b2554",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims23.lean",
+   "bytes": 26677,
+   "sha256": "4d212840dfdd23a38e417646d1740f3eab9bb82bce0fe3158887382edd5f6ac8",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims230.lean",
+   "bytes": 32313,
+   "sha256": "ec3f6151e1646683adc26fc0e2755c5c8f67a68560ab20bafbbd229eab8be7a4",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims231.lean",
+   "bytes": 15861,
+   "sha256": "c73ae35a2d5b885559d19cbca9d5169c8d92e8cf453f416de845e99d5f365cdd",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims24.lean",
+   "bytes": 63409,
+   "sha256": "19d26187294736906248a72537180b6df4e71a6ddb4e994c4fe496d731b98637",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims25.lean",
+   "bytes": 325051,
+   "sha256": "9ad7d31e3c9cfb542909506115f8f59926e55921d4ae3c7daa5b439de0fce9c5",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims26.lean",
+   "bytes": 28830,
+   "sha256": "d63f2c4331414c6998d05dfd611274a37661a77ba05e77bf49c4198d465d4738",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims27.lean",
+   "bytes": 1651033,
+   "sha256": "41d32cf6ae3c5c98bfe23ccd14d8101c8606746e1f62ae37f63665d3b6073abc",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims28.lean",
+   "bytes": 36314,
+   "sha256": "276f9531add24dadbea9e9f633c12a88f892096a1b78ff1bddf441030326336c",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims29.lean",
+   "bytes": 29761,
+   "sha256": "bc5efca31e3cdf1c3ae8f858e1e3c6207dd8a88be1d9fcf2a9e65507f4b22a0c",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims3.lean",
+   "bytes": 770369,
+   "sha256": "18d05597f827d529ac855a84eeada1631e4c7e3a0ed9fc548cb7c9feb7a54c13",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims30.lean",
+   "bytes": 365794,
+   "sha256": "123049868927fafe1c381234c1e8dd95706bfd8d0c42a2bfadc09ea682fcd5fc",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims31.lean",
+   "bytes": 171121,
+   "sha256": "64d724098546fd0b2b4cc434ac9c2f76d043651666d6ca23f45263932749e137",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims32.lean",
+   "bytes": 48173,
+   "sha256": "1c0f57cc581a984cb4c950693d6329ea5041dda9fc21976ab4ce090d35866a6a",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims33.lean",
+   "bytes": 21735,
+   "sha256": "ce0e6af052912154b5d4e6e25cb82fb8c8855c996028a0217599ded16a8abbc0",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims34.lean",
+   "bytes": 61774,
+   "sha256": "52d49d39ce26c6aaf47e7440b430e364a0e69a84fe2d708b7d735249d887f2e5",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims35.lean",
+   "bytes": 307186,
+   "sha256": "89daeef8369733af30d0f417850df9d360820865c04e5ee566c7f24c94f946bc",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims36.lean",
+   "bytes": 28296,
+   "sha256": "865fce92fb163986d32bb34e45cc1a9410746c3e0e05c9ad0e669180372ec786",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims37.lean",
+   "bytes": 137020,
+   "sha256": "f5aa53d3e9a29012ac73707e0e4f5809ec57fee5f92b51b118ecd1a7f50f3374",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims38.lean",
+   "bytes": 40549,
+   "sha256": "846b85f453eb4e89df54aee88fcf6c91d898f53379548ac007e48409ad64285a",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims39.lean",
+   "bytes": 25309,
+   "sha256": "dec66199e4abbf25b720c88e2040c0ba1c19f1fbea18c27bb27c1c2f0015ef3a",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims4.lean",
+   "bytes": 83861,
+   "sha256": "0bd85fc6edc3b8339f1ff4a616f46d04a0e5e46213a14713859f97cf33087148",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims40.lean",
+   "bytes": 432803,
+   "sha256": "b33386730ad057cde17370f3e25dd9f9bf338829a1b43ce242e151d1ea7b6832",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims41.lean",
+   "bytes": 17312,
+   "sha256": "762f79bcffebd1d347f39cbd55e241010ca1c05b8a45b1cfde40eb2451dbe12d",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims42.lean",
+   "bytes": 219711,
+   "sha256": "d01fd1e133b323b7cab9273a35ed673b75ba70069738ad67553c29f2dca1fad4",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims43.lean",
+   "bytes": 159679,
+   "sha256": "fc8d07226e874f4eca710af1adcd5d8062adc9bc5c143aff444e6a96ea1508aa",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims44.lean",
+   "bytes": 211133,
+   "sha256": "265298a89af398ca45faf10d0f7fb74c43bfeb0b64a5bfe58ede0aac0e4d39fe",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims45.lean",
+   "bytes": 273724,
+   "sha256": "354917017e75252c3bbc0b808beb4fdf42e6f3e50493cfbc16857b559cd2c6c0",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims46.lean",
+   "bytes": 50285,
+   "sha256": "c28736bdc392cf321dfea92a0d80897912175ff881d3c51d85833f6e0ed08373",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims47.lean",
+   "bytes": 9128,
+   "sha256": "4502805e113d8ced8d6024c05adcdb9f9be073ca9264665906de5088a2d352b4",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims48.lean",
+   "bytes": 255089,
+   "sha256": "72b6f851a2d912936258e025a1aca0ee8054de65d775a74fd9b00bbf1a828861",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims49.lean",
+   "bytes": 64846,
+   "sha256": "c6b7e581a7f789819b04af7f8b405280cdb6b27e96fc30251c8c894d47289e1f",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims5.lean",
+   "bytes": 298212,
+   "sha256": "1a73f0d9b7e948ddd2efa001e2e70af147bcc6fc820170ed0b560af7f78bd52a",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims50.lean",
+   "bytes": 35928,
+   "sha256": "1e748bdad9e8ce0071ca1c7dc4e07d80eb132d17c3cf3266d0e84662d4103e4e",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims51.lean",
+   "bytes": 27118,
+   "sha256": "6b1e2bffe349157607769ea4f90b4f42b808c5fc54a9080dd372225e65d94595",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims52.lean",
+   "bytes": 46954,
+   "sha256": "7612b17b75871914942e4136e07d298585e6bd019300da4e249cc2613213af74",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims53.lean",
+   "bytes": 131791,
+   "sha256": "a7221919b1d6fc303bbf9ccb4f71c49df97bc0800e844ab332d79b08b497890a",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims54.lean",
+   "bytes": 316849,
+   "sha256": "f6a85d89cc69016689a45aa03654916a945d5b375fbf59f3a857e88c62444f17",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims55.lean",
+   "bytes": 4557,
+   "sha256": "bfd3b6c2ce1c8ef206819db67ec096cb846f012884df350edba3d048f982a3a6",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims56.lean",
+   "bytes": 70412,
+   "sha256": "d3a32593ed6d237b4f326446c07f8db1db7cf80ae4b3d2a8d712e5158dc39661",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims57.lean",
+   "bytes": 184446,
+   "sha256": "297cbd6eb8271e494ceb1cfa3b51b32f74d3c8288042a74a142872463713df15",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims58.lean",
+   "bytes": 116231,
+   "sha256": "db97e026050c5d74421a1e582ebd92f09ae77a0b82ec820e70b2f1627f5fccce",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims59.lean",
+   "bytes": 65547,
+   "sha256": "a059c66e63ab28b4b966781445356968ae4220b01150f891d004c3604ec03b78",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims6.lean",
+   "bytes": 475509,
+   "sha256": "bab3501180cbb85fa4d0fb2ca43e1b08aa03567384e252b4ec9a8174dedf20f1",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims60.lean",
+   "bytes": 217520,
+   "sha256": "50183a37c73327672bea0a2325fa2200537b0720c7777389f9af2b391e797335",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims61.lean",
+   "bytes": 32256,
+   "sha256": "236e278373f6ff38267b3a868d6f8b90cf7754e763f575d64f72fc2e37dffa89",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims62.lean",
+   "bytes": 49472,
+   "sha256": "11473e6b5fa00cc33566d9a0cc002cd8450148ba11426a5038cd6a0070e91d56",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims63.lean",
+   "bytes": 28891,
+   "sha256": "be6eb38028e4d4e4d6f06be6d96693ae7b0877d6527dc943a5fa564aa1696ec9",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims64.lean",
+   "bytes": 103070,
+   "sha256": "df65bf2d8178ef4052c244983c8d325d14e519ba92783d78d6c8e3ef6689a1e2",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims65.lean",
+   "bytes": 16130,
+   "sha256": "1c35fe9ce5d9ecf115c6f185e6699e9fa19522e7394cb10747b3f741c3ba055b",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims66.lean",
+   "bytes": 26804,
+   "sha256": "f5a32679a8d6577677d1f1f09a71aab1a2c55747e79ee3fd08a2a8e7e24724f9",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims67.lean",
+   "bytes": 77376,
+   "sha256": "89581bd48ec1d3f577a7e6119fed1ea0cf90b9e24121ab1aebf570e7791b9879",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims68.lean",
+   "bytes": 38823,
+   "sha256": "303126c424c507e61f75ac6a6b6927d7bd24082a0ec019f5ad012c591cb2f6f5",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims69.lean",
+   "bytes": 222994,
+   "sha256": "5df9699288caa71133abda3e26325fed3be0855b50fa9da2198d50e5d8298b6c",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims7.lean",
+   "bytes": 33041,
+   "sha256": "2e4c9fac9e7c4bdddfd65f8a409bb1d378a6d6400d36d47b0fc6756c65c08f19",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims70.lean",
+   "bytes": 75506,
+   "sha256": "c602fa6709ac3619989760ae6f6c504181bffaa0e15183bb04add53951cbdfbb",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims71.lean",
+   "bytes": 63868,
+   "sha256": "a96a7672fdfd8f0017bb68687691b5dade6c5b42a734768be9c89caaee4e3021",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims72.lean",
+   "bytes": 42156,
+   "sha256": "c320e1584c0d2fc2167c15ed1684fe441b6685c79a0c71433965826a2b1ef67b",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims73.lean",
+   "bytes": 13942,
+   "sha256": "fb56398e57eee1d7341890ab10539103365a00418259c2ae4f378fc9339bb287",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims74.lean",
+   "bytes": 155909,
+   "sha256": "07450858f1c7f101e31bf3ce21e50ba435f4b736d3bbe9c376b4e55a159e8169",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims75.lean",
+   "bytes": 81359,
+   "sha256": "8c744ae6d03b612ee5bbbb3411dbb27b5ad17f903090eaae89345f27c55b4010",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims76.lean",
+   "bytes": 139922,
+   "sha256": "782a768d8c5dc2225946ec90d7a109b2b2008a96dd3496b40a0eb32e1488d2a5",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims77.lean",
+   "bytes": 122371,
+   "sha256": "e09f7d9d577b8a0c7e7290c78c8d517d43266d262f5c6d509c8a5cd41b637eac",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims78.lean",
+   "bytes": 22971,
+   "sha256": "d94c34c960fe5e97da0d1159fc842ea48cc346bb1d81e5645da51be6e61440af",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims79.lean",
+   "bytes": 318572,
+   "sha256": "13ce2d3aa2ca73d07a613ea7f3ac623119b029fb969d52188f962cebe6bfc6ca",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims8.lean",
+   "bytes": 72790,
+   "sha256": "a76b902f639f424c034bfac3c9bc1789d113155100ef59f9062b1bea90bec677",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims80.lean",
+   "bytes": 299674,
+   "sha256": "186c109bd8a8d6be8200efd6f1d544e10c5bdf684270c3260878e703d04c31e1",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims81.lean",
+   "bytes": 109752,
+   "sha256": "f0ecfdb18a3eee58c27d5dd3356812bd4802b8190f13c7c703b0dca13b0e8e3f",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims82.lean",
+   "bytes": 29708,
+   "sha256": "8032c4539e4a6a701a1bb50f80fcc741fe97df3630c84c08cf44398104bbc8d8",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims83.lean",
+   "bytes": 154600,
+   "sha256": "3607417acb39560caae414a267dc29cc58d9ec418851f1d1488db2d548fd8830",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims84.lean",
+   "bytes": 424194,
+   "sha256": "1df53d580f3481cf223faf8a1bdddcb42c9e375960e3a2bec1387f1d83aa1a5e",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims85.lean",
+   "bytes": 62811,
+   "sha256": "79ba8cd1673e61a42891b315be0e333f8e782c913feb73e115def8170cdd3ff9",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims86.lean",
+   "bytes": 71408,
+   "sha256": "6de6a6af209bb41f3c5a23fddd7eb5831f91da9f9f0fa7d823f3a65a974f6a96",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims87.lean",
+   "bytes": 12485,
+   "sha256": "3843aabec813800952de99ad6a8cfbd01bdcee1de4d879c19d510a725b99b7a1",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims88.lean",
+   "bytes": 47689,
+   "sha256": "df963b382c0cbc3bf1fd61db591c5626fc9bc83b319fc4e61812152bacc94c37",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims89.lean",
+   "bytes": 139955,
+   "sha256": "f7aa63986c9a4499b5382aa0a1b5eaadf4a4c223a64221b10e109b15055cd2cd",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims9.lean",
+   "bytes": 143473,
+   "sha256": "4283ce2cb25e5608050c99c676616cc0a6b35fc46f50aa8e94f9f346c541b2a8",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims90.lean",
+   "bytes": 178569,
+   "sha256": "8653a58ee585c22e63791b117367ec9255f5ce13ad5bbdde42752a5aba1d445e",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims91.lean",
+   "bytes": 14821,
+   "sha256": "9bce452bc96ad5078e37e120d9fd0e871221d0ab42c18f955356af251ccc420b",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims92.lean",
+   "bytes": 33541,
+   "sha256": "64925c21428d8ef25a7a380c9ac3277f731b364d4402bdc3c36502d742eccabf",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims93.lean",
+   "bytes": 41447,
+   "sha256": "0ffea3841bd81d1ead1d2dc3a661984510ff02493ebe4abde50daafb003a5851",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims94.lean",
+   "bytes": 31863,
+   "sha256": "d83e158f698318cf69d77c3636d58dd0e9a5d3cac997bc2107f9abaf627efb04",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims95.lean",
+   "bytes": 26018,
+   "sha256": "ae2888a7f19f2760642246db8db2921093d086fdce64676c6b66154369a1c02f",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims96.lean",
+   "bytes": 131298,
+   "sha256": "7067a301f69f6810be9b7b7d2f78eb671cf52e89783c5ecf2290dde7e3e79168",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims97.lean",
+   "bytes": 27684,
+   "sha256": "160a140ebebe8d5ab69c7bfaa15cb15272cbb65ba356437954921a0b0d956b02",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims98.lean",
+   "bytes": 103185,
+   "sha256": "64196967295d2dcfb39a8e6be0ad852f1033538a7083afed3bea3b58c432af83",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Claims99.lean",
+   "bytes": 26800,
+   "sha256": "590b7e5fceb387c29d2c2debbc94282169a2e4f07e2528a31255a21763344c2a",
+   "imports": [
+    "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Shared.lean",
+   "bytes": 20215,
+   "sha256": "01d34229e2b6b41ba95ae63882c714b64ecfa0439fdc82f1a582b2d1be39ec9b",
+   "imports": [
+    "Modules.Certificate.Chunk",
+    "Modules.Check.Number.Theta",
+    "Modules.Check.Leaf.FitCheck"
+   ]
+  }
+ ]
+}

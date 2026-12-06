@@ -1,0 +1,190 @@
+{
+ "solid": "other/right-kite-pentagonal-trapezohedron",
+ "pieces": [
+  {
+   "file": "Claims0.lean",
+   "bytes": 21257,
+   "sha256": "8084d2a2f0ce520195d9f386a2bb39f2c438f6781f8123b5af89c56e9e5b5118",
+   "imports": [
+    "Polyhedra.Other.RightKitePentagonalTrapezohedron.Certificates.Shared",
+    "Modules.Certificate.Native"
+   ]
+  },
+  {
+   "file": "Root0.lean",
+   "bytes": 158837,
+   "sha256": "824646472be4c3a735941573534f06bec393a0a42808fc0b7baf429b50320bff",
+   "imports": [
+    "Polyhedra.Other.RightKitePentagonalTrapezohedron.Certificates.Shared",
+    "Modules.Nieuwland.Cover"
+   ]
+  },
+  {
+   "file": "Root1.lean",
+   "bytes": 44585,
+   "sha256": "b0931a6d02dbb296025b2ab9e6c7bddf0c09d74b709f6833f32a6aef09a3d0fa",
+   "imports": [
+    "Polyhedra.Other.RightKitePentagonalTrapezohedron.Certificates.Shared",
+    "Modules.Nieuwland.Cover"
+   ]
+  },
+  {
+   "file": "Root10.lean",
+   "bytes": 580632,
+   "sha256": "bb9e6598dc3c8f2f81c5d1bc9d1130d049298c704236d9d1cd3a8249b980a6b7",
+   "imports": [
+    "Polyhedra.Other.RightKitePentagonalTrapezohedron.Certificates.Shared",
+    "Modules.Nieuwland.Cover"
+   ]
+  },
+  {
+   "file": "Root11.lean",
+   "bytes": 285308,
+   "sha256": "f8be176d9dad19b49d85f35e58c11967ef83044075b63aabf3d878c82eebb06b",
+   "imports": [
+    "Polyhedra.Other.RightKitePentagonalTrapezohedron.Certificates.Shared",
+    "Modules.Nieuwland.Cover"
+   ]
+  },
+  {
+   "file": "Root2.lean",
+   "bytes": 18074,
+   "sha256": "9bd700dba552561a87bd2516000198b91b4e1d18915826aaa56e572659c15f56",
+   "imports": [
+    "Polyhedra.Other.RightKitePentagonalTrapezohedron.Certificates.Shared",
+    "Modules.Nieuwland.Cover"
+   ]
+  },
+  {
+   "file": "Root3.lean",
+   "bytes": 27137,
+   "sha256": "4e484908953986199bb7611e39362431623ffc92524254018435100bd490782b",
+   "imports": [
+    "Polyhedra.Other.RightKitePentagonalTrapezohedron.Certificates.Shared",
+    "Modules.Nieuwland.Cover"
+   ]
+  },
+  {
+   "file": "Root4.lean",
+   "bytes": 2059688,
+   "sha256": "e04d24a1ded16392aaccc5e3ce974d6ff5f62b7dd7cd5a263cb71e96f2491168",
+   "imports": [
+    "Polyhedra.Other.RightKitePentagonalTrapezohedron.Certificates.Shared",
+    "Modules.Nieuwland.Cover"
+   ]
+  },
+  {
+   "file": "Root5.lean",
+   "bytes": 185613,
+   "sha256": "9ce42b34b969fe9468a64cc27cd5ab6ba0386375ea376bcdef9abbfe359b9e0d",
+   "imports": [
+    "Polyhedra.Other.RightKitePentagonalTrapezohedron.Certificates.Shared",
+    "Modules.Nieuwland.Cover"
+   ]
+  },
+  {
+   "file": "Root6.lean",
+   "bytes": 260194,
+   "sha256": "d86ac66c17432093fb781341845785321ec15e7c6b83c752f8057311145a4d82",
+   "imports": [
+    "Polyhedra.Other.RightKitePentagonalTrapezohedron.Certificates.Shared",
+    "Modules.Nieuwland.Cover"
+   ]
+  },
+  {
+   "file": "Root7.lean",
+   "bytes": 90959,
+   "sha256": "87e5bf6e11d0b53c52e779452b295c3eeeec86340ef423e9e5ce2bd2a8a612c4",
+   "imports": [
+    "Polyhedra.Other.RightKitePentagonalTrapezohedron.Certificates.Shared",
+    "Modules.Nieuwland.Cover"
+   ]
+  },
+  {
+   "file": "Root8.lean",
+   "bytes": 2223,
+   "sha256": "692c1dca215c9c612a3b743cf7e620c206e9c473b0daf520de0fb60571ed3a1f",
+   "imports": [
+    "Polyhedra.Other.RightKitePentagonalTrapezohedron.Certificates.Root8P0",
+    "Polyhedra.Other.RightKitePentagonalTrapezohedron.Certificates.Root8P1",
+    "Polyhedra.Other.RightKitePentagonalTrapezohedron.Certificates.Root8P2",
+    "Polyhedra.Other.RightKitePentagonalTrapezohedron.Certificates.Root8P3",
+    "Modules.Check.Chart.CoverData"
+   ]
+  },
+  {
+   "file": "Root8P0.lean",
+   "bytes": 2102833,
+   "sha256": "cd0253f9bf55f2dc1fa0ab63c6d3f4d6c8d258ff5ac1ae04993e546838e930e1",
+   "imports": [
+    "Polyhedra.Other.RightKitePentagonalTrapezohedron.Certificates.Shared",
+    "Modules.Nieuwland.Cover"
+   ]
+  },
+  {
+   "file": "Root8P1.lean",
+   "bytes": 2344928,
+   "sha256": "7376bd76fdb3c402f39f26c4744b5232a0a2a7fa50f692fe28a93b30c495e97a",
+   "imports": [
+    "Polyhedra.Other.RightKitePentagonalTrapezohedron.Certificates.Shared",
+    "Modules.Nieuwland.Cover"
+   ]
+  },
+  {
+   "file": "Root8P2.lean",
+   "bytes": 1249891,
+   "sha256": "cc6f81748aad6122104ddbf049bf3d990f1e713f52dd8fff5fc728360363b999",
+   "imports": [
+    "Polyhedra.Other.RightKitePentagonalTrapezohedron.Certificates.Shared",
+    "Modules.Nieuwland.Cover"
+   ]
+  },
+  {
+   "file": "Root8P3.lean",
+   "bytes": 2731942,
+   "sha256": "620ecb93c6e406d91612e49f9861d90d35a38a1d77af3823021e64b31a91f2a6",
+   "imports": [
+    "Polyhedra.Other.RightKitePentagonalTrapezohedron.Certificates.Shared",
+    "Modules.Nieuwland.Cover"
+   ]
+  },
+  {
+   "file": "Root9.lean",
+   "bytes": 415659,
+   "sha256": "df9393375c23b75ffdacb8dc87e47b27ce0a0a99f7b2d1ad40e84164157ae798",
+   "imports": [
+    "Polyhedra.Other.RightKitePentagonalTrapezohedron.Certificates.Shared",
+    "Modules.Nieuwland.Cover"
+   ]
+  },
+  {
+   "file": "Shared.lean",
+   "bytes": 19106,
+   "sha256": "272b87ce7ab08c953ceddc430e25777d424848f0bb24bda8e29232e74bf31bce",
+   "imports": [
+    "Modules.Nieuwland.Settled",
+    "Modules.Certificate.Chunk",
+    "Modules.Check.Number.Theta",
+    "Modules.Check.Leaf.FitCheck"
+   ]
+  },
+  {
+   "file": "Touch.lean",
+   "bytes": 42308,
+   "sha256": "f5f2949c2b906c24e8556bb15efed39f7d1b94515733f05651da55e870b548af",
+   "imports": [
+    "Polyhedra.Other.RightKitePentagonalTrapezohedron.Certificates.Shared",
+    "Modules.Root.Assembly"
+   ]
+  },
+  {
+   "file": "Zones.lean",
+   "bytes": 1273,
+   "sha256": "9c6b2d76b5be640d5648775a2e3e49bdbb084729421e551a42e31a340234cef3",
+   "imports": [
+    "Polyhedra.Other.RightKitePentagonalTrapezohedron.Certificates.Claims0",
+    "Modules.Nieuwland.Zone"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "top": "Polyhedra.Other.RightKitePentagonalTrapezohedron.Result",
+ "kind": "Rupert",
+ "statements": [
+  {
+   "name": "Nieuwland.Other.RightKitePentagonalTrapezohedron.isRupert",
+   "type": "Nieuwland.Polyhedron.IsRupert Nieuwland.Other.RightKitePentagonalTrapezohedron.polyhedron"
+  },
+  {
+   "name": "Nieuwland.Other.RightKitePentagonalTrapezohedron.isOptimum",
+   "type": "Nieuwland.Polyhedron.IsOptimum Nieuwland.Other.RightKitePentagonalTrapezohedron.polyhedron Nieuwland.Other.RightKitePentagonalTrapezohedron.system Nieuwland.Other.RightKitePentagonalTrapezohedron.layout"
+  },
+  {
+   "name": "Nieuwland.Other.RightKitePentagonalTrapezohedron.hasUniqueRoot",
+   "type": "Nieuwland.PolynomialSystem.HasUniqueRoot Nieuwland.Other.RightKitePentagonalTrapezohedron.system"
+  },
+  {
+   "name": "Nieuwland.Other.RightKitePentagonalTrapezohedron.one_lt_nieuwland",
+   "type": "1 < Nieuwland.Polyhedron.nieuwland Nieuwland.Other.RightKitePentagonalTrapezohedron.polyhedron"
+  },
+  {
+   "name": "Nieuwland.Other.RightKitePentagonalTrapezohedron.enclosedBy",
+   "type": "Nieuwland.PolynomialSystem.EnclosedBy Nieuwland.Other.RightKitePentagonalTrapezohedron.system Nieuwland.Other.RightKitePentagonalTrapezohedron.layout Nieuwland.Other.RightKitePentagonalTrapezohedron.enclosure (1 / 2 ^ 100)"
+  },
+  {
+   "name": "Nieuwland.Other.RightKitePentagonalTrapezohedron.interior_nonempty",
+   "type": "(interior (Nieuwland.Polyhedron.hull Nieuwland.Other.RightKitePentagonalTrapezohedron.polyhedron)).Nonempty"
+  },
+  {
+   "name": "Nieuwland.Other.RightKitePentagonalTrapezohedron.theta_isRoot",
+   "type": "Nieuwland.polyEval [-4, 0, -2, 0, 1] Nieuwland.Other.RightKitePentagonalTrapezohedron.theta = 0 \u2227 (1.7989074399478672722612275836242 : \u211d) \u2264 Nieuwland.Other.RightKitePentagonalTrapezohedron.theta \u2227 Nieuwland.Other.RightKitePentagonalTrapezohedron.theta \u2264 (1.7989074399478672722612275836243 : \u211d)"
+  }
+ ]
+}

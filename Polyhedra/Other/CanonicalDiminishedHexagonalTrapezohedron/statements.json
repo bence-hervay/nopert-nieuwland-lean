@@ -1,0 +1,22 @@
+{
+ "top": "Polyhedra.Other.CanonicalDiminishedHexagonalTrapezohedron.Result",
+ "kind": "Nopert",
+ "statements": [
+  {
+   "name": "Nieuwland.Other.CanonicalDiminishedHexagonalTrapezohedron.isNopert",
+   "type": "Nieuwland.Polyhedron.IsNopert Nieuwland.Other.CanonicalDiminishedHexagonalTrapezohedron.polyhedron"
+  },
+  {
+   "name": "Nieuwland.Other.CanonicalDiminishedHexagonalTrapezohedron.nieuwland_eq_one",
+   "type": "Nieuwland.Polyhedron.nieuwland Nieuwland.Other.CanonicalDiminishedHexagonalTrapezohedron.polyhedron = 1"
+  },
+  {
+   "name": "Nieuwland.Other.CanonicalDiminishedHexagonalTrapezohedron.interior_nonempty",
+   "type": "(interior (Nieuwland.Polyhedron.hull Nieuwland.Other.CanonicalDiminishedHexagonalTrapezohedron.polyhedron)).Nonempty"
+  },
+  {
+   "name": "Nieuwland.Other.CanonicalDiminishedHexagonalTrapezohedron.theta_isRoot",
+   "type": "Nieuwland.polyEval [400, 0, -1728, 0, 536, 0, -48, 0, 1] Nieuwland.Other.CanonicalDiminishedHexagonalTrapezohedron.theta = 0 \u2227 (5.7920156810065629328307508193548 : \u211d) \u2264 Nieuwland.Other.CanonicalDiminishedHexagonalTrapezohedron.theta \u2227 Nieuwland.Other.CanonicalDiminishedHexagonalTrapezohedron.theta \u2264 (5.7920156810065629328307508193549 : \u211d)"
+  }
+ ]
+}
