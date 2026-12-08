@@ -1,0 +1,30 @@
+{
+ "top": "Polyhedra.Other.RectifiedRhombicDodecahedron.Result",
+ "kind": "Rupert",
+ "statements": [
+  {
+   "name": "Nieuwland.Other.RectifiedRhombicDodecahedron.isRupert",
+   "type": "Nieuwland.Polyhedron.IsRupert Nieuwland.Other.RectifiedRhombicDodecahedron.polyhedron"
+  },
+  {
+   "name": "Nieuwland.Other.RectifiedRhombicDodecahedron.isOptimum",
+   "type": "Nieuwland.Polyhedron.IsOptimum Nieuwland.Other.RectifiedRhombicDodecahedron.polyhedron Nieuwland.Other.RectifiedRhombicDodecahedron.system Nieuwland.Other.RectifiedRhombicDodecahedron.layout"
+  },
+  {
+   "name": "Nieuwland.Other.RectifiedRhombicDodecahedron.hasUniqueRoot",
+   "type": "Nieuwland.PolynomialSystem.HasUniqueRoot Nieuwland.Other.RectifiedRhombicDodecahedron.system"
+  },
+  {
+   "name": "Nieuwland.Other.RectifiedRhombicDodecahedron.one_lt_nieuwland",
+   "type": "1 < Nieuwland.Polyhedron.nieuwland Nieuwland.Other.RectifiedRhombicDodecahedron.polyhedron"
+  },
+  {
+   "name": "Nieuwland.Other.RectifiedRhombicDodecahedron.enclosedBy",
+   "type": "Nieuwland.PolynomialSystem.EnclosedBy Nieuwland.Other.RectifiedRhombicDodecahedron.system Nieuwland.Other.RectifiedRhombicDodecahedron.layout Nieuwland.Other.RectifiedRhombicDodecahedron.enclosure (1 / 2 ^ 100)"
+  },
+  {
+   "name": "Nieuwland.Other.RectifiedRhombicDodecahedron.interior_nonempty",
+   "type": "(interior (Nieuwland.Polyhedron.hull Nieuwland.Other.RectifiedRhombicDodecahedron.polyhedron)).Nonempty"
+  }
+ ]
+}
