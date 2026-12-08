@@ -1,0 +1,191 @@
+{
+ "solid": "other/lowest-nu-triangular-bipyramid",
+ "pieces": [
+  {
+   "file": "Root0.lean",
+   "bytes": 2189,
+   "sha256": "c34bf56962519b6178f1ec6e4c6b900b3a9fbe728b5a154e9b055a8ff3b48947",
+   "imports": [
+    "Polyhedra.Other.LowestNuTriangularBipyramid.Certificates.Root0P0",
+    "Polyhedra.Other.LowestNuTriangularBipyramid.Certificates.Root0P1",
+    "Polyhedra.Other.LowestNuTriangularBipyramid.Certificates.Root0P2",
+    "Polyhedra.Other.LowestNuTriangularBipyramid.Certificates.Root0P3",
+    "Modules.Check.Chart.CoverData"
+   ]
+  },
+  {
+   "file": "Root0P0.lean",
+   "bytes": 1850423,
+   "sha256": "16a1fdef99521963a69747adccdc4e81436e922e092ed15653af7033209a0b25",
+   "imports": [
+    "Polyhedra.Other.LowestNuTriangularBipyramid.Certificates.Shared",
+    "Modules.Nieuwland.Cover"
+   ]
+  },
+  {
+   "file": "Root0P1.lean",
+   "bytes": 2799804,
+   "sha256": "24388d69e6f03acd01297db1269eed4be862524f7eb96bc03b1e9edc044a0ba5",
+   "imports": [
+    "Polyhedra.Other.LowestNuTriangularBipyramid.Certificates.Shared",
+    "Modules.Nieuwland.Cover"
+   ]
+  },
+  {
+   "file": "Root0P2.lean",
+   "bytes": 1909,
+   "sha256": "ade7e7af70fa5029f334c3a557b38b010c21380e64aba5fd035f32a70f69aed6",
+   "imports": [
+    "Polyhedra.Other.LowestNuTriangularBipyramid.Certificates.Shared",
+    "Modules.Nieuwland.Cover"
+   ]
+  },
+  {
+   "file": "Root0P3.lean",
+   "bytes": 426719,
+   "sha256": "6a9a56e0be6080a3e4cf326202047639128a10a1e05ad4fceb875cda3a4ade64",
+   "imports": [
+    "Polyhedra.Other.LowestNuTriangularBipyramid.Certificates.Shared",
+    "Modules.Nieuwland.Cover"
+   ]
+  },
+  {
+   "file": "Root1.lean",
+   "bytes": 368193,
+   "sha256": "bfc07347e17347b136d22519760109001d055678cf871a0685ece1892aaa530a",
+   "imports": [
+    "Polyhedra.Other.LowestNuTriangularBipyramid.Certificates.Shared",
+    "Modules.Nieuwland.Cover"
+   ]
+  },
+  {
+   "file": "Root10.lean",
+   "bytes": 387167,
+   "sha256": "822a037b0c95f754b48b6fed7e286440cf98724603a6a95d99c9028d1efd5012",
+   "imports": [
+    "Polyhedra.Other.LowestNuTriangularBipyramid.Certificates.Shared",
+    "Modules.Nieuwland.Cover"
+   ]
+  },
+  {
+   "file": "Root11.lean",
+   "bytes": 618676,
+   "sha256": "a75695d1d75a6f2fad81eafa8ac850d9ae3da5a6818cfa65e89b80d09382a5fd",
+   "imports": [
+    "Polyhedra.Other.LowestNuTriangularBipyramid.Certificates.Shared",
+    "Modules.Nieuwland.Cover"
+   ]
+  },
+  {
+   "file": "Root2.lean",
+   "bytes": 497001,
+   "sha256": "44e6dd2496a87f107d53a4ae808a683ae973691219bfd059da1901e2ac7cdead",
+   "imports": [
+    "Polyhedra.Other.LowestNuTriangularBipyramid.Certificates.Shared",
+    "Modules.Nieuwland.Cover"
+   ]
+  },
+  {
+   "file": "Root3.lean",
+   "bytes": 440401,
+   "sha256": "ae197c75e1e46e1d3677231c0187d8b8c8717ef82798c271e09639f85418e744",
+   "imports": [
+    "Polyhedra.Other.LowestNuTriangularBipyramid.Certificates.Shared",
+    "Modules.Nieuwland.Cover"
+   ]
+  },
+  {
+   "file": "Root4.lean",
+   "bytes": 1015076,
+   "sha256": "a0d4bc61a28c902e5d89addf2c82b1917d697b29e2cb5f0201769fbb4442c693",
+   "imports": [
+    "Polyhedra.Other.LowestNuTriangularBipyramid.Certificates.Shared",
+    "Modules.Nieuwland.Cover"
+   ]
+  },
+  {
+   "file": "Root5.lean",
+   "bytes": 106020,
+   "sha256": "dd5c31c9bbb09502200c0b6669bffaf43ca64284222b1f0f8948d6559b09d3b0",
+   "imports": [
+    "Polyhedra.Other.LowestNuTriangularBipyramid.Certificates.Shared",
+    "Modules.Nieuwland.Cover"
+   ]
+  },
+  {
+   "file": "Root6.lean",
+   "bytes": 131572,
+   "sha256": "df0f350c74b8be1d071fd556066a91ea75ec0d488a331dc9c9dfc473508a587b",
+   "imports": [
+    "Polyhedra.Other.LowestNuTriangularBipyramid.Certificates.Shared",
+    "Modules.Nieuwland.Cover"
+   ]
+  },
+  {
+   "file": "Root7.lean",
+   "bytes": 105106,
+   "sha256": "72d070a653be03909742127d6e60f9debea67fded797f92d7ce6055a7f40a1fe",
+   "imports": [
+    "Polyhedra.Other.LowestNuTriangularBipyramid.Certificates.Shared",
+    "Modules.Nieuwland.Cover"
+   ]
+  },
+  {
+   "file": "Root8.lean",
+   "bytes": 1849,
+   "sha256": "93ba0c6911430d2680c4e89a31cddd8884cc510eb749646c97c18196ff222ece",
+   "imports": [
+    "Polyhedra.Other.LowestNuTriangularBipyramid.Certificates.Root8P0",
+    "Polyhedra.Other.LowestNuTriangularBipyramid.Certificates.Root8P1",
+    "Modules.Check.Chart.CoverData"
+   ]
+  },
+  {
+   "file": "Root8P0.lean",
+   "bytes": 2581563,
+   "sha256": "fabe5afa6046ead73ab399f1933a11bd83d44f772a4a3321e1066067ea1b7065",
+   "imports": [
+    "Polyhedra.Other.LowestNuTriangularBipyramid.Certificates.Shared",
+    "Modules.Nieuwland.Cover"
+   ]
+  },
+  {
+   "file": "Root8P1.lean",
+   "bytes": 1391916,
+   "sha256": "b76a7e313132a2bd8310df019716c7386ae34664507be8cba35dd29fa886f74b",
+   "imports": [
+    "Polyhedra.Other.LowestNuTriangularBipyramid.Certificates.Shared",
+    "Modules.Nieuwland.Cover"
+   ]
+  },
+  {
+   "file": "Root9.lean",
+   "bytes": 395446,
+   "sha256": "f52dd9c375239919bdf5845210a5b046d7b7ea93786e4168ee202b4d965d2390",
+   "imports": [
+    "Polyhedra.Other.LowestNuTriangularBipyramid.Certificates.Shared",
+    "Modules.Nieuwland.Cover"
+   ]
+  },
+  {
+   "file": "Shared.lean",
+   "bytes": 91214,
+   "sha256": "2dc1280666cf7c5de7c236f4b72eb2d8eb91c373fe9897e20c6662a7f8b9c583",
+   "imports": [
+    "Modules.Nieuwland.Settled",
+    "Modules.Certificate.Chunk",
+    "Modules.Check.Number.Theta",
+    "Modules.Check.Leaf.FitCheck"
+   ]
+  },
+  {
+   "file": "Touch.lean",
+   "bytes": 1673654,
+   "sha256": "1b87c331a2270243ba2fb4d521ae8fd83eb21fcfc19419e3728d0867dc097936",
+   "imports": [
+    "Polyhedra.Other.LowestNuTriangularBipyramid.Certificates.Shared",
+    "Modules.Root.WeightedMany"
+   ]
+  }
+ ]
+}

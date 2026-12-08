@@ -176,3 +176,4 @@ trapezohedron/hexagonal-trapezohedron	Polyhedra/Other/HexagonalTrapezohedron	Rup
 external/tom7/chipped-m18	Polyhedra/Other/Tom7ChippedM18	Nopert	isNopert, nieuwland_eq_one, interior_nonempty	64	58.6	862	58	nw-cm18-1124	2026-11-24T14:57:30Z
 other/canonical-diminished-hexagonal-trapezohedron	Polyhedra/Other/CanonicalDiminishedHexagonalTrapezohedron	Nopert	isNopert, nieuwland_eq_one, interior_nonempty, theta_isRoot	252	44.2	804	245	nw-dht-1205	2026-12-05T12:50:30Z
 other/right-kite-pentagonal-trapezohedron	Polyhedra/Other/RightKitePentagonalTrapezohedron	Rupert	isRupert, isOptimum, hasUniqueRoot, one_lt_nieuwland, enclosedBy, interior_nonempty, theta_isRoot	33	13.1	378	20	nw-d10-1205	2026-12-05T20:56:40Z
+other/lowest-nu-triangular-bipyramid	Polyhedra/Other/LowestNuTriangularBipyramid	Rupert	isRupert, isOptimum, hasUniqueRoot, one_lt_nieuwland, enclosedBy, interior_nonempty, theta_isRoot	33	32.9	5287	22	mn5-1207-nw6	2026-12-08T00:08:42Z

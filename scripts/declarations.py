@@ -347,9 +347,22 @@ def library_key():
     return sha(*(f"{p.relative_to(out)}={hashlib.sha256(p.read_bytes()).hexdigest()}" for p in files))
 
 
-def table(roots, lean, env):
-    """(the modules, {declaration: fingerprint}) of the compiled library under `roots`."""
-    text = LIBRARY.replace("IMPORTS", "import Lean\n" + "".join(f"import {r}\n" for r in roots)).replace("ROOTS", ", ".join(f"`{r}" for r in roots))
+def compiled_modules():
+    """Every module of the library (`Definitions`, `Modules`) with a source and a compiled olean:
+    also those that the root modules do not import, as the additive
+    `Modules/Root/WeightedMany.lean` and `Modules/System/FieldPoint.lean` (the root files stay
+    frozen). Not an olean without a source: an environment can hold stale ones of renamed files
+    (`Definitions.Polynomial`, which clashes with `Definitions.Polynomials`)."""
+    out = LEAN / ".lake/build/lib/lean"
+    return sorted(m for d in LIBS for src in [LEAN / f"{d}.lean", *(LEAN / d).rglob("*.lean")]
+                  for m in [".".join(src.relative_to(LEAN).with_suffix("").parts)]
+                  if src.exists() and (out / src.relative_to(LEAN)).with_suffix(".olean").exists())
+
+
+def table(roots, lean, env, imports=None):
+    """(the modules, {declaration: fingerprint}) of the compiled library under `roots` (name
+    prefixes), with `imports` (default: `roots`) imported."""
+    text = LIBRARY.replace("IMPORTS", "import Lean\n" + "".join(f"import {r}\n" for r in (imports or roots))).replace("ROOTS", ", ".join(f"`{r}" for r in roots))
     modules, entries = [], {}
     for f in run_lean(text, lean, env):
         if f[0] == b"M":
@@ -365,11 +378,15 @@ def library(lean, env, log=lambda s: None):
     from the compiled library and kept beside it (`.lake/build/declarations.json`) under the
     oleans' digest."""
     cache, key = LEAN / ".lake/build/declarations.json", library_key()
+    every = compiled_modules()
     if cache.exists():
         t = json.loads(cache.read_text())
-        if t.get("key") == key:
+        # a table of the root files' imports alone lacks the additive modules: a kept module that
+        # imports one never stood (mn5-1207-nw4: Touch, 4 h, compiled again over
+        # `Modules.Root.WeightedMany`, "gone"); such a table is made again
+        if t.get("key") == key and set(every) <= set(t["modules"]):
             return t
-    modules, decls = table(LIBS, lean, env)
+    modules, decls = table(LIBS, lean, env, imports=sorted(set(LIBS) | set(every)))
     t = {"key": key, "modules": modules, "decls": decls}
     tmp = cache.with_suffix(".tmp")
     tmp.write_text(json.dumps(t))
