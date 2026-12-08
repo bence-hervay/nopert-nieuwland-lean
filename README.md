@@ -87,6 +87,11 @@ Nieuwland numbers:
   **only root inside a rational bounding box** (uniqueness also proved in Lean).
 * An **integer polynomial** irreducible over ℚ that has the Nieuwland number as a root, for all
   Platonic, Archimedean, and Catalan solids (Lean proves the root, PARI/GP the irreducibility).
+* **Rupertness in every dimension** ([`HigherDimensions/`](HigherDimensions/)): the higher-dimensional
+  generalisations of the cube, the octahedron, and the tetrahedron (the hypercube, the cross-polytope, and the
+  regular simplex) are Rupert in every dimension d ≥ 2. From 5D on these are the only regular polytopes, so
+  **every regular polytope of dimension 5 or more is Rupert**. Each is one theorem for all d at once, using only
+  Lean's three axioms (no `native_decide`).
 
 ## Highlights
 
@@ -276,6 +281,8 @@ toolchain's clang, which run the checkers as compiled code (`scripts/native.py`)
 Definitions/                  the definitions above (4 files)
 Modules/                      the shared machinery: checkers, certificate formats, polynomial roots
 Polyhedra/<Family>/<Solid>/   one folder per solid, in its family's folder
+HigherDimensions/             Rupertness in ℝᵈ, a Lake package of its own: its definitions, and the hypercube,
+                              cross-polytope, and simplex Rupert for every d ≥ 2 (its README)
 scripts/                      fetch the certificates, compile and audit solids, tests; graphs.py: the pictures below
 explorer/                     index.html (the atlas), solids/ (a page per solid), graphs/ (the Lean proofs as graphs)
 docs/                         plots of how the definitions use each other; images/: the pictures above

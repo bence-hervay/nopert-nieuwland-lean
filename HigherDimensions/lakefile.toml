@@ -1,0 +1,36 @@
+# Rupertness in any dimension: a Lake package of its own, so that lean-new's lakefile, its library and every
+# proof built with them stay untouched. Its modules are `HigherDimensions.*`; they import only Mathlib and
+# each other, never lean-new's `Definitions` or `Modules` and never the old tree. Mathlib is lean-new's
+# (`.lake/packages` links to lean-new's, the manifest pins the same revisions).
+#
+#     cd lean-new/HigherDimensions && lake build
+name = "higherDimensions"
+version = "0.1.0"
+keywords = ["math"]
+srcDir = ".."
+defaultTargets = ["HigherDimensions"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+weak.linter.mathlibStandardSet = true
+weak.linter.style.header = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.34.1"
+
+# The definitions (they import only each other and Mathlib), the shared proof machinery (Modules), the
+# polytopes (per family its Definition, its Proof and its Result, like lean-new's Polyhedra), and the
+# sanity checks of the definitions.
+[[lean_lib]]
+name = "HigherDimensions"
+# (Globs only below Definitions/, Modules/ and Polytopes/: a glob of all of HigherDimensions would walk
+# .lake.)
+roots = ["HigherDimensions.Definitions", "HigherDimensions.Modules", "HigherDimensions.Polytopes",
+  "HigherDimensions.Checks"]
+globs = ["HigherDimensions.Definitions.*", "HigherDimensions.Modules.+", "HigherDimensions.Polytopes.+",
+  "HigherDimensions.Checks"]
