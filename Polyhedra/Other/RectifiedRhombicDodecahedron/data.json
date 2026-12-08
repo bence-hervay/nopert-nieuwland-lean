@@ -1,6 +1,6 @@
 {
   "family": "Other",
-  "name": "Rectified Rhombic Dodecahedron",
+  "name": "Rectified Rhombic Dodecahedron (Rubik's Snake Ball)",
   "nu": 1.007591554248272,
   "nu_100_decimals": "1.0075915542482721352883556239302898493996130695063544678075586571690729608920210345509862026164063115",
   "nu_polynomial": "1936 + 5425*nu^4 + 324*nu^8 - 5416*nu^2 - 2268*nu^6",
