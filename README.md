@@ -5,7 +5,7 @@
 **[Open the Rupertness and Nieuwland explorer](https://bence.io/nieuwland-explorer/)**, or run it from this repository
 ([below](#the-explorer-1)). Click a picture to see it in full.
 
-| ![The atlas of the 179 solids](docs/images/explorer-atlas.png) | ![The truncated octahedron passing through itself](docs/images/explorer-passage.png) | ![The algebraic definition of the cube's optimum](docs/images/explorer-algebraic.png) |
+| ![The atlas of the 180 solids](docs/images/explorer-atlas.png) | ![The truncated octahedron passing through itself](docs/images/explorer-passage.png) | ![The algebraic definition of the cube's optimum](docs/images/explorer-algebraic.png) |
 | :-: | :-: | :-: |
 | The atlas: every solid with its ν | The truncated octahedron on its way through itself, the plug (blue) scaled by ℓ between 1 and ν | The cube: the algebraic definition of ν = 3√2/4 and an optimal pose |
 
@@ -54,6 +54,9 @@ Noperts:
   all the Noperts above
 * **New: a 13-vertex Nopert**, the
   [canonical diminished hexagonal trapezohedron](https://bence.io/nieuwland-explorer/solids/other_canonical-diminished-hexagonal-trapezohedron)
+* **New: the [132-Pentagon Polyhedron](https://bence.io/nieuwland-explorer/solids/external_steininger-yurkevich-132)
+  is a Nopert**: David I. McCooey's polyhedron with 200 vertices and 132 pentagonal faces, named as
+  a candidate by Jakob Steininger and Sergey Yurkevich
 
 Nieuwland numbers:
 
@@ -69,7 +72,7 @@ Nieuwland numbers:
 
 ## What this repository contains
 
-* **A Lean-verified Rupertness result for 179 solids**, 154 Rupert and 25 Nopert:
+* **A Lean-verified Rupertness result for 180 solids**, 154 Rupert and 26 Nopert:
   * **Platonic** solids (all 5)
   * **Archimedean** solids (all 13)
   * **Catalan** solids (all 13)
@@ -79,7 +82,7 @@ Nieuwland numbers:
   * Dipyramids P<sup>*</sup><sub>n</sub> (9; n ≤ 12)
   * Trapezohedra A<sup>*</sup><sub>n</sub> (9; n ≤ 12)
   * Triakis tetrahedra TT<sub>α</sub> (9; 1/2 ≤ α ≤ 1/√3)
-  * Other (11)
+  * Other (12)
 * **A Lean-verified exact Nieuwland number ν for each of these solids.**
 * **A Lean-verified exact pose** (for the Rupert ones) that achieves a weak fit after scaling
   by the optimal ν.
@@ -133,8 +136,11 @@ Nieuwland numbers:
   arithmetic beyond double precision.
 * **The largest proof.** The
   [metagyrate diminished rhombicosidodecahedron](https://bence.io/nieuwland-explorer/solids/johnson_metagyrate-diminished-rhombicosidodecahedron)
-  (ν ≈ 1.0061553565…) has the most modules and the longest compilation: 2,317 modules with 2,295
-  `native_decide` checks, 4.4 GB of Lean, and 20.7 hours to compile on a machine with 16 vCPUs.
+  (ν ≈ 1.0061553565…) has the longest compilation: 2,317 modules with 2,295 `native_decide`
+  checks, 4.4 GB of Lean, and 20.7 hours to compile on a machine with 16 vCPUs. The
+  [132-Pentagon Polyhedron](https://bence.io/nieuwland-explorer/solids/external_steininger-yurkevich-132),
+  a Nopert, has the most modules, 8,124 in 2.3 GB, most of them one or two claims of its
+  certificate each.
   Three Noperts have more Lean: the metabigyrate rhombicosidodecahedron, 6.1 GB in 1,564 modules,
   the gyrate rhombicosidodecahedron, 5.3 GB, and, by 20 MB, the paragyrate diminished
   rhombicosidodecahedron.
@@ -252,7 +258,7 @@ Each solid's `Result.lean` states, in the namespace `Nieuwland.<Family>.<Solid>`
 | `interior_nonempty` | the polyhedron is full-dimensional |
 
 A Nopert's `Result.lean` states `isNopert`, `nieuwland_eq_one : ν polyhedron = 1`, and
-`interior_nonempty`. The 83 solids whose coordinates use an irrational number θ also state
+`interior_nonempty`. The 84 solids whose coordinates use an irrational number θ also state
 `theta_isRoot`: θ is a root of its polynomial, between two rationals at most 2⁻¹⁰⁰ apart.
 
 Seven Rupert solids, the truncated icosahedron, the rhombicuboctahedron, the truncated
@@ -302,7 +308,7 @@ The solids are in seven family folders:
 | `Johnson` | 92 | 87 | 5 |
 | `Prism`: P<sub>n</sub>, n = 3, 5, …, 12 | 9 | 9 | 0 |
 | `Antiprism`: A<sub>n</sub>, n = 4, …, 12 | 9 | 9 | 0 |
-| `Other` | 38 | 23 | 15 |
+| `Other` | 39 | 23 | 16 |
 
 * The prisms and antiprisms have regular faces; the square prism is the cube and the triangular
   antiprism the octahedron.
@@ -327,7 +333,10 @@ The solids are in seven family folders:
   numerical search found, ν ≈ 1.0072238253 (its θ has degree 192); and the rectified rhombic
   dodecahedron, Rupert: the convex hull of the rhombic dodecahedron's edge midpoints, the 24
   permutations of (±3, ±1, ±1), with 6 squares, 12 rectangles of sides in the ratio √2 : 1, and
-  8 equilateral triangles; ν ≈ 1.0075915542, of algebraic degree 8.
+  8 equilateral triangles; ν ≈ 1.0075915542, of algebraic degree 8; and David I. McCooey's
+  132-Pentagon Polyhedron, which Steininger and Yurkevich named as a candidate, a Nopert: 200
+  vertices, 330 edges, and 132 pentagonal faces, centrally symmetric with the icosahedral symmetry
+  group, over a quartic field; of it too only the vertex coordinates were taken.
 * Chiral solids are stored in their laevo form.
 
 A solid's folder imports only Mathlib, `Definitions`, and `Modules`, never another solid. Each
@@ -445,13 +454,13 @@ The cube's `data.json`, shortened:
 
 ## The explorer
 
-The explorer shows the 179 solids in an atlas. A Rupert solid's page lets you slide the scale of
+The explorer shows the 180 solids in an atlas. A Rupert solid's page lets you slide the scale of
 the plug from 1 to ν and watch it pass through the hole, in 3D and in shadow, and shows the
 algebraic description, with ν precise to 100 digits and rounded down. A Nopert's page shows the
 solid. The pictures are drawn in floating point; the proofs are in Lean. It is [online](https://bence.io/nieuwland-explorer/), and runs locally from
 `explorer/` ([below](#the-explorer-1)).
 
-At its bottom, the Lean proofs as graphs: every Lean module of the 179 solids (over 50 GB) and its
+At its bottom, the Lean proofs as graphs: every Lean module of the 180 solids (over 50 GB) and its
 imports, a cluster for each solid, grouped by family; and the shared library's definitions and
 theorems with what each uses, from the definitions down to the certificate formats
 ([how to draw them](#pictures-of-the-lean-proofs)).
@@ -554,7 +563,7 @@ ok: Polyhedra/Platonic/Cube: 65 modules, 29.6 MB, compiled in 614 s (0 kept); au
 537 constants, axioms: Lean's three and 50 native_decide axioms of the solid's modules
 ```
 
-Every result line is also appended to `checks.tsv`. The release holds the archives of all 179
+Every result line is also appended to `checks.tsv`. The release holds the archives of all 180
 solids. From a fresh clone on a machine with 16 vCPUs, step 1 took about 6 minutes, and the cube,
 the triangular dipyramid, the zomeball, and the square trapezohedron passed in 326, 94, 271, and
 2,868 s.
@@ -570,7 +579,7 @@ Solids run cheapest first. `--clean` deletes a passed solid's pieces and compile
 the disk small. `build.py` runs a module only when the machine has a core and the memory that the
 module is predicted to need, so `--jobs` can be the number of cores.
 
-Rough costs, from our builds: about 3,200 core-hours for all 179 solids. Most take minutes to a
+Rough costs, from our builds: about 3,300 core-hours for all 180 solids. Most take minutes to a
 few core-hours (55 under one core-hour, 128 under ten). The longest, the metagyrate diminished
 rhombicosidodecahedron (2,317 modules, 4.4 GB of Lean), compiled in 20.7 hours on a machine with
 16 vCPUs and 64 GB; the most Lean, 6.1 GB, is the metabigyrate rhombicosidodecahedron's. Memory:

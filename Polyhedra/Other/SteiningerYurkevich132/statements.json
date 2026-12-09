@@ -1,0 +1,22 @@
+{
+ "top": "Polyhedra.Other.SteiningerYurkevich132.Result",
+ "kind": "Nopert",
+ "statements": [
+  {
+   "name": "Nieuwland.Other.SteiningerYurkevich132.isNopert",
+   "type": "Nieuwland.Polyhedron.IsNopert Nieuwland.Other.SteiningerYurkevich132.polyhedron"
+  },
+  {
+   "name": "Nieuwland.Other.SteiningerYurkevich132.nieuwland_eq_one",
+   "type": "Nieuwland.Polyhedron.nieuwland Nieuwland.Other.SteiningerYurkevich132.polyhedron = 1"
+  },
+  {
+   "name": "Nieuwland.Other.SteiningerYurkevich132.interior_nonempty",
+   "type": "(interior (Nieuwland.Polyhedron.hull Nieuwland.Other.SteiningerYurkevich132.polyhedron)).Nonempty"
+  },
+  {
+   "name": "Nieuwland.Other.SteiningerYurkevich132.theta_isRoot",
+   "type": "Nieuwland.polyEval [5/1189, -210/1189, 2155/1189, -4230/1189, 1] Nieuwland.Other.SteiningerYurkevich132.theta = 0 \u2227 (0.0821365024859431746289276542568 : \u211d) \u2264 Nieuwland.Other.SteiningerYurkevich132.theta \u2227 Nieuwland.Other.SteiningerYurkevich132.theta \u2264 (0.0821365024859431746289276542569 : \u211d)"
+  }
+ ]
+}

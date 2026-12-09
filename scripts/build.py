@@ -712,12 +712,21 @@ AUDIT_TYPE = """open Lean Elab Command Term in
 """
 
 
+# The audit's array literal of the solid's modules reaches Lean's default maxRecDepth (512) in the code
+# generator somewhere between 2,317 modules (the metagyrate diminished rhombicosidodecahedron, the most of any
+# solid audited before) and 8,124 (the 132-Pentagon Polyhedron, n132-1209-nw2: "maximum recursion depth
+# reached in the code generator"); above AUDIT_RECDEPTH_MODULES its `#eval` lifts the limit, the value the
+# screen permits. No solid audited before has more modules, so their audit programs are unchanged.
+AUDIT_RECDEPTH_MODULES = 2400
+AUDIT_DEEP = "set_option maxRecDepth 100000 in\n"
+
+
 def audit(top, mods, statements, lean, env):
     """Check in Lean, on the built modules (`top` imported): each of `statements` (a theorem's
     name and the type it must have, as Lean source with full names) has exactly that type; the
     constants of `mods`; the axioms of the theorems. Returns the numbers of `native_decide`
     axioms and of constants."""
-    text = (f"import {top}\n"
+    text = (f"import {top}\n" + (AUDIT_DEEP if len(mods) > AUDIT_RECDEPTH_MODULES else "")
             + AUDIT.format(mods=", ".join(f"`{m}" for m in sorted(mods)), thms=", ".join(f"`{t}" for t, _ in statements))
             + "".join(AUDIT_TYPE.format(thm=t, ty=ty) for t, ty in statements))
     out = lean_output(text, lean, env)
