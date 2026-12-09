@@ -220,10 +220,13 @@ def solid_name(repo, fam, sol):
 
 
 def modules_graph(repo):
-    """Every module: name, purpose, bytes, solid ("Family.Folder" or "" for the shared ones); the imports."""
+    """Every module: name, purpose, bytes, solid ("Family.Folder" or "" for the shared ones); the imports.
+    The Lean files are the tracked ones and the untracked ones git does not ignore: a new solid's files are
+    drawn before the commit that adds them with the picture (the 132-Pentagon Polyhedron's first picture,
+    2026-12-09, missed its seven untracked files: 44,278 modules for 44,285)."""
     nodes, edges = {}, []
-    files = subprocess.run(["git", "-C", str(repo), "ls-files", "*.lean"], capture_output=True, text=True,
-                           check=True).stdout.split()
+    files = subprocess.run(["git", "-C", str(repo), "ls-files", "--cached", "--others", "--exclude-standard",
+                            "*.lean"], capture_output=True, text=True, check=True).stdout.split()
     imp = re.compile(r"^import\s+(\S+)", re.M)
     for f in files:
         mod = f[:-5].replace("/", ".")
