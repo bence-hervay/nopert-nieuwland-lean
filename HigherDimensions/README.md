@@ -3,12 +3,15 @@
 **The hypercube, the cross-polytope, and the regular simplex are Rupert in every dimension d ≥ 2.** These are the
 higher-dimensional generalisations of the cube, the octahedron, and the tetrahedron. From 5D on they are the only
 regular polytopes, so **every regular polytope of dimension 5 or more is Rupert**. (In 3D all five Platonic
-solids are Rupert, which the 3D part of this repository proves too. In 4D, the 24-cell, the 600-cell, and the
-120-cell are open.)
+solids are Rupert, which the 3D part of this repository proves too. In 4D, the 24-cell is a Nopert, below; the
+600-cell and the 120-cell are open.)
 
 Each is one theorem for all d at once, proved by induction on the dimension, not dimension by dimension. The
 proofs use only Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`), with no
 `native_decide` and no computation outside Lean's kernel.
+
+**The 24-cell is a Nopert**: it does not fit through itself ([below](#the-24-cell-is-a-nopert)). That proof checks
+a large certificate with compiled code.
 
 ## What you need to trust
 
@@ -98,6 +101,133 @@ lake exe cache get   # Mathlib's prebuilt files, in a fresh clone
 lake build
 ```
 
-With Mathlib built, the whole package builds in a few minutes, and an incremental build takes about 15 s. To see the axioms, run `#print axioms` on
+With Mathlib's prebuilt files, the package builds in under two minutes on 8 cores (about 9 CPU-minutes), and an
+incremental build takes about 15 s. A plain `lake build` leaves out the 24-cell's certificate and its final
+theorem; they have a target of their own ([below](#checking-the-24-cell)). To see the axioms, run `#print axioms` on
 `Nieuwland.HigherDimensions.Hypercube.isRupert`, `Nieuwland.HigherDimensions.CrossPolytope.isRupert`, and
 `Nieuwland.HigherDimensions.Simplex.isRupert`. Each gives `[propext, Classical.choice, Quot.sound]`.
+
+## The 24-cell is a Nopert
+
+<img src="../docs/images/cell24.png" width="360" alt="The 24-cell in a 4D perspective, in blue on black: its 24 vertices, its 96 edges, and its triangles drawn faintly">
+
+**The 24-cell does not fit through itself.** It is the regular 4-dimensional polytope with 24 vertices, 96
+edges, 96 triangles, and 24 octahedral cells (above, in a 4D perspective).
+[`Polytopes/cell24/Definition.lean`](Polytopes/cell24/Definition.lean) defines it as the convex hull of the 24
+points ±eᵢ ± eⱼ (the permutations of (±1, ±1, 0, 0)), listed one by one, and
+[`Polytopes/cell24/Result.lean`](Polytopes/cell24/Result.lean) proves, in the namespace
+`Nieuwland.HigherDimensions.cell24` and with no hypothesis,
+
+```lean
+theorem isNopert : polytope.IsNopert
+```
+
+With the definitions above for d = 4: no rotations R₁ and R₂ in SO(4) and no shift t in ℝ³ put the shadow of
+the turned 24-cell, shifted by t, into the interior of the shadow of the other turned 24-cell.
+
+### What is trusted
+
+The definitions are the ones above. The proof has two parts.
+
+* **The theory, checked by Lean's kernel.** The proof reduces a fit to finitely many boxes of parameters and
+  proves two theorems: if a certificate checker accepts every box, the 24-cell is a Nopert
+  (`cell24.Proof.isNopert_of_rootOK`), and the checker is sound (`cell24.Proof.step_sound`). Both use only
+  Lean's three axioms.
+* **The certificate, checked by compiled code.** The checker runs on the certificate's data in 134 chunk
+  theorems, each proved by `native_decide`: Lean compiles the checker, runs it, and records its answer as one
+  axiom per chunk, `Certificates.cell24.chunkNNNN._native.native_decide.ax_1_1`, which states that the checker
+  accepts that chunk's data.
+
+So `#print axioms Nieuwland.HigherDimensions.cell24.isNopert` lists `propext`, `Classical.choice`,
+`Quot.sound`, and these 134 chunk axioms, nothing else. Trusted besides Lean's kernel, then: Lean's compiler with
+its C backend, which run the checker, as for the Noperts of the 3D part.
+
+An audit in Lean ([`Modules/Certificate/Audit.lean`](Modules/Certificate/Audit.lean), run by
+[`scripts/cell24/audit.py`](scripts/cell24/audit.py)) checks this. The result's axioms must be Lean's three and
+one `native_decide` axiom per chunk theorem, each stating exactly `checkChunk magicCRT1 step lo hi data = true`
+with `data` a string literal of its own module, and the chunks' ranges must be the manifest's, in order. The code
+the checker runs may not use `implemented_by`, `extern`, `opaque`, or `partial`, and no other axiom may be
+declared. The certificate's modules may import only Lean's core and the checker's code, and must be exactly what
+the generator writes. With `data`, every chunk's data must have the manifest's size and SHA-256.
+
+### How the proof goes
+
+* **Reduction** ([`Proof/Reduction.lean`](Polytopes/cell24/Proof/Reduction.lean)). A fit with rotations R₁ and
+  R₂ makes the 24-cell fit through its own image under Φ = R₂ᵀR₁. Composed with a reflection that maps the
+  24-cell to itself, Φ becomes an *improper* orthogonal map (determinant −1) that fits as well.
+* **Criteria** ([`Modules/NoFit/`](Modules/NoFit/)). A reflection never fits. Nor does Φ if it has an
+  *antipodal chain*: points y₀, …, y_k of the polar polytope {x | p · x ≤ 1 for every vertex p}, whose images
+  under Φ lie in it too, each two consecutive points on a common facet, and so y_k and −y₀. The 24-cell is
+  centrally symmetric, so the shift drops out.
+* **Cover** ([`Modules/Charts/`](Modules/Charts/), [`Proof/Cover.lean`](Polytopes/cell24/Proof/Cover.lean)).
+  Up to the 24-cell's symmetries, every remaining Φ has a normal form, a point of one of the charts
+  (parametrisations) of a fundamental region; 463,040 boxes of parameters tile the charts. The certificate halves
+  each box into a tree of smaller boxes, and each leaf of the tree gives a reason: an antipodal chain all over
+  the leaf; a symmetry showing that Φ is not in normal form there; the leaf lies outside the fundamental region;
+  or another chart covers it.
+* **Checker** ([`Modules/Check/`](Modules/Check/), [`Modules/Arith/`](Modules/Arith/)). It checks each leaf's
+  reason with polynomial bounds over the leaf's box in exact dyadic arithmetic. Its soundness,
+  `checkRoot_sound`, is proved once in the kernel.
+
+**The certificate** has 13,946,589 leaves in 134 chunks, 566,181,803 bytes of data in all. Its pieces are
+generated Lean modules (`All.lean` and the 134 `Chunks/ChunkNNNN.lean`) and their data (`data/chunk-NNNN.dat`),
+566 MB in 269 files, too large for Git. They are the asset
+[`HigherDimensions.cell24.tar.xz`](https://github.com/bence-hervay/nopert-nieuwland-lean/releases/download/certificates/HigherDimensions.cell24.tar.xz)
+(323 MB) of the release `certificates`, beside the 3D solids' archives.
+[`Certificates/cell24/manifest.json`](Certificates/cell24/manifest.json) lists each piece with its size and
+SHA-256, and [`Certificates/cell24/manifest.tsv`](Certificates/cell24/manifest.tsv) lists the chunks: number,
+first root, end, bytes of data, leaves, and the data's SHA-256.
+[`scripts/cell24/gen_modules.py`](scripts/cell24/gen_modules.py) writes the modules from `manifest.tsv`. (Their
+comments name it by its path in the repository where the certificate was made, `code/scripts/cell24/lean/`.)
+
+### Checking the 24-cell
+
+From this directory, after `lake exe cache get`:
+
+**Quick: the theory, without the certificate (minutes).** `lake build` builds every module but the
+certificate's: the reduction, the criteria, the cover, the checker and its soundness, and the audit. Then
+
+```sh
+cat > /tmp/Cell24Axioms.lean <<'LEAN'
+import HigherDimensions.Polytopes.cell24.Proof.Nopert
+import HigherDimensions.Polytopes.cell24.Proof.Certificate
+#check @Nieuwland.HigherDimensions.cell24.Proof.isNopert_of_rootOK
+#print axioms Nieuwland.HigherDimensions.cell24.Proof.isNopert_of_rootOK
+#print axioms Nieuwland.HigherDimensions.cell24.Proof.step_sound
+LEAN
+lake env lean /tmp/Cell24Axioms.lean
+```
+
+shows that `isNopert_of_rootOK` turns `∀ j < chartData.atlasSize, RootOK polytope chartData j` (every box is
+checked) into `polytope.IsNopert`, and that both theorems use only `[propext, Classical.choice, Quot.sound]`.
+
+**The certificate's pieces.**
+
+```sh
+python3 scripts/certificates.py fetch cell24
+```
+
+downloads the asset (with `gh` if it is logged in, otherwise over HTTPS), checks every piece's size and SHA-256
+against `manifest.json`, and only then puts the pieces into `Certificates/cell24/`. By hand: download the asset,
+run `tar -xJf HigherDimensions.cell24.tar.xz` here, and check with `python3 scripts/certificates.py status cell24`.
+
+**One chunk (about 12 minutes).** `lake build HigherDimensions.Certificates.cell24.Chunks.Chunk0133` builds the
+checker's native code and the theorem of the last chunk, whose data are 1.6 MB.
+
+**Everything (about 64 core-hours).**
+
+```sh
+lake build cell24Certificates
+python3 scripts/cell24/audit.py Certificates/cell24/manifest.tsv Certificates/cell24 full data
+```
+
+The first command builds the checker's native code, the 134 chunk theorems, `All` (every box is checked), and
+`Result`. The chunks took 64 core-hours on our machines (Google Cloud C2D), from 12 to 67 minutes each. Each
+needs up to about 1 GB of memory, and Lake builds them in parallel. `All` and `Result` then take a few seconds
+and 3.8 GB. The audit ends with `audit: ok: Nieuwland.HigherDimensions.cell24.isNopert: Lean's axioms
+and 134 chunk axioms (roots 0..463039, 566181803 bytes), sources as generated, data as in the manifest`.
+
+Checked in a fresh clone: `lake build` without the certificate, the quick route above, and the one chunk. The
+certificate's modules and data, and the compiled checker's code, are byte for byte those of the build that was
+audited. With the chunk built here and that build's other 133 compiled chunks in place, `All`, `Result`, and the
+audit with data pass here too.

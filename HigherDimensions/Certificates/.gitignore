@@ -1,0 +1,7 @@
+# Certificate pieces (generated Lean modules and their data) are the release asset
+# HigherDimensions.<name>.tar.xz (`python3 scripts/certificates.py fetch <name>`); only the manifests are in Git.
+*
+!.gitignore
+!*/
+!*/manifest.json
+!*/manifest.tsv

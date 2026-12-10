@@ -95,6 +95,10 @@ Nieuwland numbers:
   regular simplex) are Rupert in every dimension d ≥ 2. From 5D on these are the only regular polytopes, so
   **every regular polytope of dimension 5 or more is Rupert**. Each is one theorem for all d at once, using only
   Lean's three axioms (no `native_decide`).
+* **The 24-cell is a Nopert** ([`HigherDimensions/`](HigherDimensions/README.md#the-24-cell-is-a-nopert)): the
+  regular 4-dimensional polytope with 24 vertices does not fit through itself. The kernel checks the theory,
+  which uses only Lean's three axioms, and compiled code checks the certificate's 13.9 million leaves through
+  `native_decide`, one axiom per chunk (134 chunks, 566 MB, in the release `certificates`).
 
 ## Highlights
 
@@ -287,8 +291,8 @@ toolchain's clang, which run the checkers as compiled code (`scripts/native.py`)
 Definitions/                  the definitions above (4 files)
 Modules/                      the shared machinery: checkers, certificate formats, polynomial roots
 Polyhedra/<Family>/<Solid>/   one folder per solid, in its family's folder
-HigherDimensions/             Rupertness in ℝᵈ, a Lake package of its own: its definitions, and the hypercube,
-                              cross-polytope, and simplex Rupert for every d ≥ 2 (its README)
+HigherDimensions/             Rupertness in ℝᵈ, a Lake package of its own: its definitions, the hypercube,
+                              cross-polytope, and simplex Rupert for every d ≥ 2, and the 24-cell a Nopert (its README)
 scripts/                      fetch the certificates, compile and audit solids, tests; graphs.py: the pictures below
 explorer/                     index.html (the atlas), solids/ (a page per solid), graphs/ (the Lean proofs as graphs)
 docs/                         plots of how the definitions use each other; images/: the pictures above

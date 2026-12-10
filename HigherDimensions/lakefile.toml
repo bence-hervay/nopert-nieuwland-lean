@@ -29,8 +29,34 @@ rev = "v4.34.1"
 [[lean_lib]]
 name = "HigherDimensions"
 # (Globs only below Definitions/, Modules/ and Polytopes/: a glob of all of HigherDimensions would walk
-# .lake.)
+# .lake. The 24-cell's result, `Polytopes/cell24/Result`, imports the generated certificate and is
+# built with `cell24Certificates` below, so the 24-cell's other parts are named one by one.)
 roots = ["HigherDimensions.Definitions", "HigherDimensions.Modules", "HigherDimensions.Polytopes",
   "HigherDimensions.Checks"]
-globs = ["HigherDimensions.Definitions.*", "HigherDimensions.Modules.+", "HigherDimensions.Polytopes.+",
+globs = ["HigherDimensions.Definitions.*", "HigherDimensions.Modules.+",
+  "HigherDimensions.Polytopes.Simplex.+", "HigherDimensions.Polytopes.Hypercube.+",
+  "HigherDimensions.Polytopes.CrossPolytope.+", "HigherDimensions.Polytopes.cell24.Definition",
+  "HigherDimensions.Polytopes.cell24.Proof.+", "HigherDimensions.Polytopes.cell24.Code.+",
   "HigherDimensions.Checks"]
+
+# The certificate checks' run-time code: modules importing only Lean core, in `Code` directories. Other
+# modules import it as ordinary Lean; its native shared library (`CertificateCode:shared`) is built only
+# for the certificate modules below, which load it, so that `native_decide` there runs compiled code.
+# Every module a `Code` module imports must be a `Code` module (else the shared library would link
+# HigherDimensions's, Mathlib included).
+[[lean_lib]]
+name = "CertificateCode"
+roots = []
+globs = ["HigherDimensions.Modules.Certificate.Code.+", "HigherDimensions.Modules.Arith.Code.+",
+  "HigherDimensions.Modules.Check.Code.+", "HigherDimensions.Modules.Charts.Code.+",
+  "HigherDimensions.Modules.Pose.Code.+", "HigherDimensions.Polytopes.cell24.Code.+"]
+
+# The generated certificate modules (chunk theorems and their assembly; not in git, written by
+# code/scripts/cell24/lean/ from the exported data) and the 24-cell's result, which imports them; outside
+# HigherDimensions's globs, and no module inside them imports one, so that a plain `lake build` never
+# builds them: `lake build cell24Certificates` (or code/scripts/cell24/lean/assemble.sh).
+[[lean_lib]]
+name = "cell24Certificates"
+roots = []
+globs = ["HigherDimensions.Certificates.cell24.+", "HigherDimensions.Polytopes.cell24.Result"]
+dynlibs = ["CertificateCode:shared"]
