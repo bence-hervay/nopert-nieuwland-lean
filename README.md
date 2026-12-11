@@ -96,7 +96,9 @@ Nieuwland numbers:
   **every regular polytope of dimension 5 or more is Rupert**. Each is one theorem for all d at once, using only
   Lean's three axioms (no `native_decide`). For the hypercube, ν ≥ 1 + 27·9⁻ᵈ in every dimension d ≥ 2; the
   staircase rotations behind this bound cannot reach 1 + 81·9⁻ᵈ, so for them ν − 1 shrinks like 9⁻ᵈ, with base
-  exactly 9. An upper bound for the true ν is open.
+  exactly 9. An upper bound for the true ν is open. For these rotations Lean also proves the exact limit
+  (ν − 1)·9ᵈ → C = (9/2)(h/γ)², with γ and h the limits of two explicit sequences, and the first 100 decimals of
+  C = 49.69147 08326 64122 88965…
 * **The 24-cell is a Nopert** ([`HigherDimensions/`](HigherDimensions/README.md#the-24-cell-is-a-nopert)): the
   regular 4-dimensional polytope with 24 vertices does not fit through itself. The kernel checks the theory,
   which uses only Lean's three axioms, and compiled code checks the certificate's 13.9 million leaves through

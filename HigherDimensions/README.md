@@ -109,6 +109,40 @@ Some angles reach the scale 1 + 27·9⁻ᵈ, and no angles reach 1 + 81·9⁻ᵈ
 between 27·9⁻ᵈ and 81·9⁻ᵈ: it shrinks like 9⁻ᵈ, with base exactly 9. An upper bound for the true ν of the
 hypercube is open.
 
+**The constant, exactly.** [`Polytopes/Hypercube/Limit.lean`](Polytopes/Hypercube/Limit.lean) defines the best
+scale of this construction, `staircaseScale n`: the supremum of the scales μ > 0 at which some angles give every
+axis screen length below 1 / μ, the test above. Times 9ᵈ, its excess over 1 tends to a constant C made of two
+sequences:
+
+* x₀ = 0 and xₖ₊₁ = 2xₖ + √(1 + xₖ²); γ is the limit of xₖ / 3ᵏ (they increase; in Lean γ is their
+  supremum). γ = 0.38533 65491…
+* a₀ = 1, and aₖ₊₁ is the root in (0, aₖ) of y (3 − y²) / (1 + y²) = aₖ (there is exactly one; in Lean aₖ₊₁ is
+  the infimum of such roots). h is the limit of 3ᵏ aₖ (they increase; in Lean h is their supremum).
+  h = 1.28048 61127…
+* C = (9 / 2) (h / γ)².
+
+```lean
+theorem tendsto_staircaseScale :
+    Tendsto (fun n => (staircaseScale n - 1) * 9 ^ (n + 1)) atTop (𝓝 Limit.C)
+```
+
+So, with d = n + 1, the staircase's ν is 1 + (C + o(1)) 9⁻ᵈ. The same file proves the first 100 decimals of C:
+
+```lean
+theorem C_digits :
+    let N : ℕ := 49 * 10 ^ 100 + 6914708326_6412288965_3707164613_0192200283_9783632278 * 10 ^ 50
+      + 1151824745_9681179643_5801240423_2205828647_4920694291
+    (N : ℝ) < 10 ^ 100 * C ∧ 10 ^ 100 * C < N + 1
+```
+
+that is,
+
+C = 49.69147 08326 64122 88965 37071 64613 01922 00283 97836 32278
+11518 24745 96811 79643 58012 40423 22058 28647 49206 94291…
+
+Beside them, in the namespace `Limit`: `a_succ` (aₖ₊₁ is the unique root in (0, aₖ)), `tendsto_x` (γ is the
+limit of xₖ / 3ᵏ), `tendsto_a` (h is the limit of 3ᵏ aₖ), and the check `a_one : a 1 = √2 - 1`.
+
 The cross-polytope ([`Definition.lean`](Polytopes/CrossPolytope/Definition.lean),
 [`Result.lean`](Polytopes/CrossPolytope/Result.lean)) is the hull of the 2d points ±eᵢ. The regular simplex
 ([`Definition.lean`](Polytopes/Simplex/Definition.lean), [`Result.lean`](Polytopes/Simplex/Result.lean)) is the
@@ -133,6 +167,18 @@ hull of the unit vectors eᵢ and the point c (1, …, 1) with c = (1 − √(d 
   least about √(2x) to the screen lengths at the scale 1 + x, each turn roughly triples that, and the first two
   axes need it below √2 − 1 at the end. A scale that fits is at most d, so ν is finite.
   ([`Polytopes/Hypercube/Proof/`](Polytopes/Hypercube/Proof/))
+- **The limit C and its digits.** Fix every later turn so that its new axis has screen length exactly
+  m = √(1 − σ²), with σ = κ·3⁻ⁿ. The screen length still to come after each turn then follows one recursion. It
+  grows like σ·xⱼ while it is small, each step roughly tripling it. Near the end it climbs the levels aₖ in reverse,
+  since one step takes aₖ₊₁ to about aₖ. The first two axes need it below a₁ = √2 − 1 at the end. That holds for
+  κ = (1 − ε) h / γ and fails, for every choice of the turns, at κ = (1 + ε) h / γ. The scale is 1 / m, and
+  (1 / m − 1)·9ᵈ → 9κ² / 2 = (1 ∓ ε)² C. For the digits, Lean's kernel runs 110 steps of whole-number enclosures of
+  xₖ and aₖ (Newton's method proposes them; whole-number arithmetic checks each step). It then uses
+  γ ≤ xₖ / 3ᵏ + 3 / (16·3ᵏ xₖ) and h ≤ 3ᵏ aₖ (1 + aₖ²). This is `decide +kernel`, about 0.2 s of kernel time,
+  with no `native_decide`. ([`Proof/Sequences.lean`](Polytopes/Hypercube/Proof/Sequences.lean),
+  [`Proof/Orbit.lean`](Polytopes/Hypercube/Proof/Orbit.lean),
+  [`Proof/Asymptotics.lean`](Polytopes/Hypercube/Proof/Asymptotics.lean),
+  [`Proof/Digits.lean`](Polytopes/Hypercube/Proof/Digits.lean))
 
 The margins of the Rupertness witnesses are positive in every dimension but tiny. For the hypercube, other angles
 of the same staircase give the margin 27·9⁻ᵈ, a lower bound for ν (above). For the cross-polytope and the
@@ -153,7 +199,8 @@ incremental build takes about 15 s. A plain `lake build` leaves out the 24-cell'
 theorem; they have a target of their own ([below](#checking-the-24-cell)). To see the axioms, run `#print axioms` on
 `Nieuwland.HigherDimensions.Hypercube.isRupert`, `Nieuwland.HigherDimensions.CrossPolytope.isRupert`, and
 `Nieuwland.HigherDimensions.Simplex.isRupert`, and on the hypercube's `fitsThrough_smul`, `le_nieuwland`,
-`exists_staircase_mul_screenLength_lt`, and `staircase_exists_lt_mul_screenLength`. Each gives
+`exists_staircase_mul_screenLength_lt`, `staircase_exists_lt_mul_screenLength`, `tendsto_staircaseScale`,
+`Limit.C_digits`, `Limit.a_succ`, `Limit.tendsto_x`, `Limit.tendsto_a`, and `Limit.a_one`. Each gives
 `[propext, Classical.choice, Quot.sound]`.
 
 ## The 24-cell is a Nopert
