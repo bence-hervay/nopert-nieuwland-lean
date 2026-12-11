@@ -16,8 +16,8 @@ a large certificate with compiled code.
 ## What you need to trust
 
 Surprisingly little has to be trusted beyond Mathlib. The definitions translate the definition of Rupertness in
-ℝᵈ line by line. They are in two short files of [`Definitions/`](Definitions/), 73 lines, mostly comments, and these
-are the lines that matter.
+ℝᵈ line by line. They are in three short files of [`Definitions/`](Definitions/), 98 lines, mostly comments, and
+these are the lines that matter.
 
 From [`Definitions/Polytopes.lean`](Definitions/Polytopes.lean): a polytope is the convex hull of finitely many
 points of ℝᵈ.
@@ -47,6 +47,17 @@ def Polytope.IsNopert {d : ℕ} (P : Polytope d) : Prop :=
   ¬ P.IsRupert
 ```
 
+From [`Definitions/Nieuwland.lean`](Definitions/Nieuwland.lean): the polytope scaled by c, and the Nieuwland number
+ν(P), the supremum of the scales c > 0 at which the scaled copy fits through P.
+
+```lean
+noncomputable def Polytope.smul {d : ℕ} (c : ℝ) (P : Polytope d) : Polytope d where
+  vertices := P.vertices.image (c • ·)
+
+noncomputable def Polytope.nieuwland {d : ℕ} (P : Polytope d) : ℝ :=
+  sSup {c : ℝ | 0 < c ∧ (P.smul c).FitsThrough P}
+```
+
 For d = 3 these are the definitions of lean-new's [`Definitions/`](../Definitions/), where `proj` is called
 `projXY`. [`Checks.lean`](Checks.lean) has small sanity checks of the definitions.
 
@@ -68,6 +79,36 @@ dimension:
 theorem isRupert (d : ℕ) (hd : 2 ≤ d) : (polytope d).IsRupert
 ```
 
+The same file proves that the hypercube scaled by 1 + 27·9⁻ᵈ fits through it, so **ν(hypercube) ≥ 1 + 27·9⁻ᵈ in
+every dimension d ≥ 2**:
+
+```lean
+theorem fitsThrough_smul (d : ℕ) (hd : 2 ≤ d) :
+    ((polytope d).smul (1 + 27 / 9 ^ d)).FitsThrough (polytope d)
+
+theorem le_nieuwland (d : ℕ) (hd : 2 ≤ d) : 1 + 27 / 9 ^ d ≤ (polytope d).nieuwland
+```
+
+The fit uses the staircase `staircase c s n`, a rotation of ℝⁿ⁺¹ built from n plane turns with free angles
+([`Polytopes/Hypercube/Staircase.lean`](Polytopes/Hypercube/Staircase.lean); `tiltUp` and `screenLength` are in
+[`Modules/Staircase.lean`](Modules/Staircase.lean)). The scaled hypercube passes when every axis has screen length
+below 1 / scale, where the screen length of an axis is the ℓ₁ length of its shadow. Two theorems bound how far
+this family goes, with d = n + 1:
+
+```lean
+theorem exists_staircase_mul_screenLength_lt (n : ℕ) (hn : 1 ≤ n) :
+    ∃ c s : ℕ → ℝ, (∀ i, c i ^ 2 + s i ^ 2 = 1) ∧
+      ∀ k, (1 + 27 / 9 ^ (n + 1)) * screenLength (staircase c s n) k < 1
+
+theorem staircase_exists_lt_mul_screenLength (n : ℕ) (hn : 1 ≤ n) (c s : ℕ → ℝ)
+    (hcs : ∀ i, c i ^ 2 + s i ^ 2 = 1) :
+    ∃ k, 1 < (1 + 81 / 9 ^ (n + 1)) * screenLength (staircase c s n) k
+```
+
+Some angles reach the scale 1 + 27·9⁻ᵈ, and no angles reach 1 + 81·9⁻ᵈ. So for this construction ν − 1 stays
+between 27·9⁻ᵈ and 81·9⁻ᵈ: it shrinks like 9⁻ᵈ, with base exactly 9. An upper bound for the true ν of the
+hypercube is open.
+
 The cross-polytope ([`Definition.lean`](Polytopes/CrossPolytope/Definition.lean),
 [`Result.lean`](Polytopes/CrossPolytope/Result.lean)) is the hull of the 2d points ±eᵢ. The regular simplex
 ([`Definition.lean`](Polytopes/Simplex/Definition.lean), [`Result.lean`](Polytopes/Simplex/Result.lean)) is the
@@ -87,9 +128,15 @@ hull of the unit vectors eᵢ and the point c (1, …, 1) with c = (1 − √(d 
 - **Shared.** [`Modules/Shadows.lean`](Modules/Shadows.lean) holds the criterion that both routes use: an open
   convex set inside the hole's shadow that contains the shadows of the plug's vertices gives a fit.
   [`Modules/Rotations.lean`](Modules/Rotations.lean) holds facts about orthogonal matrices.
+- **The hypercube's ν.** The same staircase, with the first turn at 45° and every later turn chosen so that its new
+  axis has screen length exactly 1 − 27·9⁻ᵈ. For the other bound, the last axis forces the later turns to add at
+  least about √(2x) to the screen lengths at the scale 1 + x, each turn roughly triples that, and the first two
+  axes need it below √2 − 1 at the end. A scale that fits is at most d, so ν is finite.
+  ([`Polytopes/Hypercube/Proof/`](Polytopes/Hypercube/Proof/))
 
-The margins are positive in every dimension but tiny, so these witnesses prove Rupertness without bounding the
-Nieuwland number usefully.
+The margins of the Rupertness witnesses are positive in every dimension but tiny. For the hypercube, other angles
+of the same staircase give the margin 27·9⁻ᵈ, a lower bound for ν (above). For the cross-polytope and the
+simplex, no useful bound for ν is proved.
 
 ## Checking
 
@@ -105,7 +152,9 @@ With Mathlib's prebuilt files, the package builds in under two minutes on 8 core
 incremental build takes about 15 s. A plain `lake build` leaves out the 24-cell's certificate and its final
 theorem; they have a target of their own ([below](#checking-the-24-cell)). To see the axioms, run `#print axioms` on
 `Nieuwland.HigherDimensions.Hypercube.isRupert`, `Nieuwland.HigherDimensions.CrossPolytope.isRupert`, and
-`Nieuwland.HigherDimensions.Simplex.isRupert`. Each gives `[propext, Classical.choice, Quot.sound]`.
+`Nieuwland.HigherDimensions.Simplex.isRupert`, and on the hypercube's `fitsThrough_smul`, `le_nieuwland`,
+`exists_staircase_mul_screenLength_lt`, and `staircase_exists_lt_mul_screenLength`. Each gives
+`[propext, Classical.choice, Quot.sound]`.
 
 ## The 24-cell is a Nopert
 

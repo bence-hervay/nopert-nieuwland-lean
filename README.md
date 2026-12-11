@@ -94,7 +94,9 @@ Nieuwland numbers:
   generalisations of the cube, the octahedron, and the tetrahedron (the hypercube, the cross-polytope, and the
   regular simplex) are Rupert in every dimension d ≥ 2. From 5D on these are the only regular polytopes, so
   **every regular polytope of dimension 5 or more is Rupert**. Each is one theorem for all d at once, using only
-  Lean's three axioms (no `native_decide`).
+  Lean's three axioms (no `native_decide`). For the hypercube, ν ≥ 1 + 27·9⁻ᵈ in every dimension d ≥ 2; the
+  staircase rotations behind this bound cannot reach 1 + 81·9⁻ᵈ, so for them ν − 1 shrinks like 9⁻ᵈ, with base
+  exactly 9. An upper bound for the true ν is open.
 * **The 24-cell is a Nopert** ([`HigherDimensions/`](HigherDimensions/README.md#the-24-cell-is-a-nopert)): the
   regular 4-dimensional polytope with 24 vertices does not fit through itself. The kernel checks the theory,
   which uses only Lean's three axioms, and compiled code checks the certificate's 13.9 million leaves through
